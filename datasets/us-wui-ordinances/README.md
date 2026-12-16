@@ -18,7 +18,7 @@ the `stage` field so proposals never contaminate active-code determinations.
 - **Methodology:** https://fireapproved.com/methodology/
 - **Records (`v2026.12.15`):** 125 ordinances
   across 23 states and 50 local jurisdictions.
-- **Published copies:** [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances)
+- **Published copies:** [Zenodo](https://doi.org/10.5281/zenodo.25277511) · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances)
 
 ## Files
 
@@ -56,7 +56,7 @@ the `stage` field so proposals never contaminate active-code determinations.
   local row is earned by a verified primary source document.
 
 **Citation:** FireApproved.com (2026). *US Wildland-Urban Interface (WUI) ordinances & code tracker*
-(Version 2026.12.15) [Data set]. https://fireapproved.com/places/ — CC BY 4.0.
+(Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.25277511 — CC BY 4.0.
 
 - **License:** CC BY 4.0 — see the repository [LICENSE](../../LICENSE.md).
 

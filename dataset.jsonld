@@ -84,7 +84,8 @@
       "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinances across 23 US states and 50 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
       "url": "https://fireapproved.com/places/",
       "mainEntityOfPage": "https://fireapproved.com/places/",
-      "citation": "FireApproved.com (2026). US Wildland-Urban Interface (WUI) ordinances & code tracker (Version 2026.12.15) [Data set]. https://fireapproved.com/places/",
+      "identifier": "https://doi.org/10.5281/zenodo.25277511",
+      "citation": "FireApproved.com (2026). US Wildland-Urban Interface (WUI) ordinances & code tracker (Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.25277511",
       "keywords": [
         "wildfire",
         "defensible space",

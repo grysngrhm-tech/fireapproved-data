@@ -14,6 +14,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.22099755
     description: CAL FIRE OSFM Building Materials Listing — WUI category censuses (Zenodo Concept DOI)
+  - type: doi
+    value: 10.5281/zenodo.25277511
+    description: US Wildland-Urban Interface (WUI) ordinances & code tracker (Zenodo Concept DOI)
 abstract: >-
   Primary-sourced scientific and statutory datasets from FireApproved.com:
   plant flammability evidence with USFS FEIS fire ecology and maintenance
