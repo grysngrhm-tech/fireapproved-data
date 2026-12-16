@@ -14,15 +14,16 @@
       "https://github.com/grysngrhm-tech/fireapproved-data"
     ]
   },
-  "version": "2026.08.25",
+  "version": "2026.12.15",
   "dataset": [
     {
       "@type": "Dataset",
       "name": "Plant flammability evidence directory",
-      "description": "3801 plants carrying 27007 cited flammability evidence rows, plus the 130-source registry they are attributed to. Each row keeps the source's own wording of its finding, the edition, and the date the document was read. Classifications are computed from the evidence by a published rule, so they can be reproduced.",
+      "description": "3848 taxa carrying 30240 cited flammability evidence rows from 204 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "url": "https://fireapproved.com/plants/",
       "mainEntityOfPage": "https://fireapproved.com/plants/",
-      "citation": "FireApproved.com (2026). Plant flammability evidence directory [Data set]. https://fireapproved.com/plants/",
+      "identifier": "https://doi.org/10.5281/zenodo.22099745",
+      "citation": "FireApproved.com (2026). Plant flammability evidence directory (Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.22099745",
       "keywords": [
         "wildfire",
         "defensible space",
@@ -52,13 +53,23 @@
         },
         {
           "@type": "DataDownload",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/plants-evidence/plants-evidence.jsonl"
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/plants-evidence/plant-sources.csv"
         },
         {
           "@type": "DataDownload",
           "encodingFormat": "text/csv",
-          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/plants-evidence/plant-sources.csv"
+          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/plants-evidence/plants-feis.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/plants-evidence/plants-maintenance.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/jsonl",
+          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/plants-evidence/plants-evidence.jsonl"
         },
         {
           "@type": "DataDownload",
@@ -69,11 +80,53 @@
     },
     {
       "@type": "Dataset",
+      "name": "US Wildland-Urban Interface (WUI) ordinances & code tracker",
+      "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinances across 23 US states and 50 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
+      "url": "https://fireapproved.com/places/",
+      "mainEntityOfPage": "https://fireapproved.com/places/",
+      "citation": "FireApproved.com (2026). US Wildland-Urban Interface (WUI) ordinances & code tracker (Version 2026.12.15) [Data set]. https://fireapproved.com/places/",
+      "keywords": [
+        "wildfire",
+        "defensible space",
+        "home hardening",
+        "plant flammability",
+        "building codes",
+        "wildland-urban interface"
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "FireApproved",
+        "url": "https://fireapproved.com"
+      },
+      "isAccessibleForFree": true,
+      "sameAs": "https://github.com/grysngrhm-tech/fireapproved-data/tree/main/datasets/us-wui-ordinances",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": {
+        "@type": "Organization",
+        "name": "FireApproved",
+        "url": "https://fireapproved.com"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/us-wui-ordinances/us-wui-ordinances.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/jsonl",
+          "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/us-wui-ordinances/us-wui-ordinances.jsonl"
+        }
+      ]
+    },
+    {
+      "@type": "Dataset",
       "name": "CAL FIRE OSFM Building Materials Listing — WUI category censuses",
       "description": "276 listed wildland-urban-interface building products across 16 OSFM category codes, from a frozen snapshot. Every listing in a covered category is present. Each row keeps the listing ID, the product name as the listing records it, the BML application number, and the expiry.",
       "url": "https://fireapproved.com/data/",
       "mainEntityOfPage": "https://fireapproved.com/data/",
-      "citation": "FireApproved.com (2026). CAL FIRE OSFM Building Materials Listing — WUI category censuses [Data set]. https://fireapproved.com/data/",
+      "identifier": "https://doi.org/10.5281/zenodo.22099755",
+      "citation": "FireApproved.com (2026). CAL FIRE OSFM Building Materials Listing — WUI category censuses (Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.22099755",
       "keywords": [
         "wildfire",
         "defensible space",
@@ -103,18 +156,18 @@
         },
         {
           "@type": "DataDownload",
-          "encodingFormat": "application/json",
+          "encodingFormat": "application/jsonl",
           "contentUrl": "https://raw.githubusercontent.com/grysngrhm-tech/fireapproved-data/main/datasets/osfm-bml-censuses/osfm-bml-censuses.jsonl"
         }
       ]
     },
     {
       "@type": "Dataset",
-      "name": "ORSC R327 local adoption",
-      "description": "5 Oregon municipalities that have adopted ORSC Section R327, each cited to the state list or the ordinance itself.",
+      "name": "ORSC R327 local adoption (legacy subset)",
+      "description": "5 Oregon municipalities that have adopted ORSC Section R327, each cited to the state list or the ordinance itself. Superseded by us-wui-ordinances.",
       "url": "https://fireapproved.com/data/r327-adoption/",
       "mainEntityOfPage": "https://fireapproved.com/data/r327-adoption/",
-      "citation": "FireApproved.com (2026). ORSC R327 local adoption [Data set]. https://fireapproved.com/data/r327-adoption/",
+      "citation": "FireApproved.com (2026). ORSC R327 local adoption (legacy subset) (Version 2026.12.15) [Data set]. https://fireapproved.com/data/r327-adoption/",
       "keywords": [
         "wildfire",
         "defensible space",

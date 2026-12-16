@@ -1,26 +1,26 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below, and link the canonical page."
 title: FireApproved.com structured data
-version: "2026.08.25"
-date-released: "2026-08-25"
+version: "2026.12.15"
+date-released: "2026-12-15"
 license: CC-BY-4.0
 type: dataset
 url: https://fireapproved.com
 repository-code: https://github.com/grysngrhm-tech/fireapproved-data
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.22099746
-    description: Plant flammability evidence directory
+    value: 10.5281/zenodo.22099745
+    description: Plant flammability evidence directory (Zenodo Concept DOI — resolves to latest version)
   - type: doi
-    value: 10.5281/zenodo.22099756
-    description: CAL FIRE OSFM Building Materials Listing — WUI category censuses
+    value: 10.5281/zenodo.22099755
+    description: CAL FIRE OSFM Building Materials Listing — WUI category censuses (Zenodo Concept DOI)
 abstract: >-
-  Structured data from FireApproved.com, a citation directory for
-  wildfire-resistant construction and plants: plant flammability evidence
-  with the source's own wording preserved, and complete censuses of the
-  CAL FIRE OSFM Building Materials Listing. Every status links to the
-  source document it came from; classifications are computed from the
-  cited evidence by a published rule, never hand-assigned.
+  Primary-sourced scientific and statutory datasets from FireApproved.com:
+  plant flammability evidence with USFS FEIS fire ecology and maintenance
+  assertions, a national US WUI building-code and defensible-space ordinance
+  tracker, and complete frozen CAL FIRE OSFM Building Materials Listing
+  censuses. Every record links to its primary source; statuses are computed
+  from cited evidence by a published rule, never hand-assigned.
 keywords:
   - wildfire
   - defensible space
@@ -29,6 +29,7 @@ keywords:
   - building codes
   - wildland-urban interface
   - fire-resistant plants
+  - wui ordinances
   - open data
 authors:
   - name: FireApproved.com

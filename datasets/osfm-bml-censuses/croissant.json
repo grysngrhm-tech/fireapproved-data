@@ -55,8 +55,8 @@
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/data/",
-  "version": "2026.08.25",
-  "datePublished": "2026-08-25",
+  "version": "2026.12.15",
+  "datePublished": "2026-12-15",
   "creator": {
     "@type": "Organization",
     "name": "FireApproved",
@@ -84,8 +84,8 @@
       "name": "osfm-bml-censuses.csv",
       "contentUrl": "osfm-bml-censuses.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "134178 B",
-      "sha256": "cda957633ff7fa22922b0b0acb14591b42aa6ece7b436c96302f276120d2d247"
+      "contentSize": "134807 B",
+      "sha256": "b7e14236cd3753ee6f2cb1d198e3a6c914c5b5303cb9bfc211141ff0a2c9c192"
     },
     {
       "@type": "cr:FileObject",
@@ -93,8 +93,8 @@
       "name": "osfm-bml-censuses.jsonl",
       "contentUrl": "osfm-bml-censuses.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "125829 B",
-      "sha256": "45fda1a1141959132e815d0718a4544774865e6bb6756e090a50e65b99ddff0c"
+      "contentSize": "126381 B",
+      "sha256": "ea56ccc6b78de5e6882ca3b4335da42a6d9486070a06544b20da7dbf00bb473e"
     }
   ],
   "recordSet": [

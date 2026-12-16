@@ -14,15 +14,14 @@ puts it outside a wildfire-hardening directory. An honest absence is data.
 
 - **Canonical pages:** https://fireapproved.com/data/ (one page per category,
   each with a JSON twin at `/data/{id}.json`)
-- **Methodology:** https://fireapproved.com/methodology
+- **Methodology:** https://fireapproved.com/methodology/
 - **Records:** 276 listings across 16 category codes.
 - **Coverage:** California OSFM WUI listings issued 2026-03-19 through
   2026-08-19, frozen 2026-08-25. Not a nationwide materials census.
-- **Published copies (v2026.08.25):**
-  [Zenodo DOI 10.5281/zenodo.22099756](https://doi.org/10.5281/zenodo.22099756)
+- **Published copies (evergreen Concept DOI):**
+  [Zenodo DOI 10.5281/zenodo.22099755](https://doi.org/10.5281/zenodo.22099755)
   · [Hugging Face](https://huggingface.co/datasets/fireapproved/osfm-bml-censuses)
   · [Kaggle](https://www.kaggle.com/datasets/fireapproved/osfm-bml-censuses)
-  · [Wikidata Q141177780](https://www.wikidata.org/wiki/Q141177780)
 - **Files here:**
   - `osfm-bml-censuses.csv` — **Start here.** Every row from every category
     flattened into one table, with `categoryCode`, `category` and
@@ -30,8 +29,7 @@ puts it outside a wildfire-hardening directory. An honest absence is data.
     Values are otherwise unaltered.
   - `osfm-bml-censuses.jsonl` — one line per category page, each line the
     verbatim JSON twin published on the site.
-  - `croissant.json` — Croissant 1.1 metadata (what Hugging Face and Kaggle
-    read). Validated with `mlcroissant validate --jsonld`.
+  - `croissant.json` — MLCommons Croissant 1.1 metadata.
 
 ## What this is not
 
@@ -64,14 +62,12 @@ puts it outside a wildfire-hardening directory. An honest absence is data.
 | `notes` | BML application number, issue date, expiry date, snapshot date |
 
 **Citation:** FireApproved.com (2026). *CAL FIRE OSFM Building Materials
-Listing — WUI category censuses* [Data set]. https://fireapproved.com/data/ —
-CC BY 4.0.
+Listing — WUI category censuses* [Data set]. https://doi.org/10.5281/zenodo.22099755 — CC BY 4.0.
 
 - **License:** CC BY 4.0 — see the repository [LICENSE](../../LICENSE.md).
 
 The live site is the source of truth. This mirror is rebuilt from the built
-site by `scripts/build-data-mirror.mjs` in the fireapproved-com repository,
-and each twin carries its own `lastVerified` date.
+site by `scripts/build-data-mirror.mjs` in the fireapproved-com repository.
 
 <!-- about:start -->
 
@@ -91,17 +87,23 @@ It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
   One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/), cited to the
-  ordinance rather than to a summary of it.
+  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
+  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
-  or [by the source that rated it](https://fireapproved.com/plants/source/), and
-  grouped for a place on [Grow](https://fireapproved.com/grow/).
-- 🏠 **[Materials](https://fireapproved.com/materials/)** — the vents, siding,
-  decking, windows and roofing that are actually listed and tested, with the
-  [standards](https://fireapproved.com/standards/) behind them and a
-  [lapse log](https://fireapproved.com/materials/lapse-log/) for listings that
-  have expired. [Build](https://fireapproved.com/build/) walks the house by
+  or [by the source that rated it](https://fireapproved.com/plants/source/),
+  grouped for a place on [Grow](https://fireapproved.com/grow/), paired with
+  [Swap My Yard](https://fireapproved.com/grow/swap/) replacements and a free
+  [embeddable plant lookup](https://fireapproved.com/embed/plant-check/) for
+  Firewise committees.
+- 🏠 **[Materials](https://fireapproved.com/materials/)** — the
+  [vents](https://fireapproved.com/build/vents/), siding, decking, windows and
+  roofing in our [curated catalog](https://fireapproved.com/materials/catalog/)
+  that are actually listed and tested, with
+  [standards](https://fireapproved.com/standards/) ([IWUIC](https://fireapproved.com/standards/iwuic/),
+  [CAL FIRE BML](https://fireapproved.com/standards/cal-fire-bml/)) behind them
+  and a [lapse log](https://fireapproved.com/materials/lapse-log/) for listings
+  that have expired. [Build](https://fireapproved.com/build/) walks the house by
   assembly.
 - 📚 **[Learn](https://fireapproved.com/learn/)** — plain-language answers,
   from [where to start](https://fireapproved.com/guides/hardening-ladder/) to
@@ -116,14 +118,6 @@ It covers the whole decision, not just the planting list:
 [the plant directory](https://fireapproved.com/plants/) ·
 [the materials directory](https://fireapproved.com/materials/) ·
 [how this is built](https://fireapproved.com/methodology/)
-
-> **Changed since the 2026-08-25 snapshot.** The site reorganized around
-> location on 2026-08-26. `/states/`, `/plants/state/` and `/plants/zone/` are
-> gone; [`/places/`](https://fireapproved.com/places/) is the state trunk, and
-> [Build](https://fireapproved.com/build/), [Grow](https://fireapproved.com/grow/)
-> and [Learn](https://fireapproved.com/learn/) are the three branches off it.
-> Record URLs in the data files (`/plants/{id}/`, `/materials/{id}/`) did not
-> move, so rows published against the earlier snapshot still resolve.
 
 ### Why this data is worth citing
 

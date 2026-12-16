@@ -1,0 +1,428 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "US Wildland-Urban Interface (WUI) ordinances & code tracker",
+  "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinances across 23 US states and 50 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://fireapproved.com/places/",
+  "version": "2026.12.15",
+  "datePublished": "2026-12-15",
+  "creator": {
+    "@type": "Organization",
+    "name": "FireApproved",
+    "url": "https://fireapproved.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FireApproved",
+    "url": "https://fireapproved.com"
+  },
+  "keywords": [
+    "wildfire",
+    "defensible space",
+    "home hardening",
+    "plant flammability",
+    "building codes",
+    "wildland-urban interface"
+  ],
+  "citeAs": "FireApproved.com (2026). US Wildland-Urban Interface (WUI) ordinances & code tracker [Data set]. https://fireapproved.com/places/",
+  "sameAs": "https://github.com/grysngrhm-tech/fireapproved-data/tree/main/datasets/us-wui-ordinances",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "us-wui-ordinances.csv",
+      "name": "us-wui-ordinances.csv",
+      "contentUrl": "us-wui-ordinances.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "122835 B",
+      "sha256": "01400ea460e7d9d7876dfaa2ece485b87cae53466a828313f53e01c12477f472"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "us-wui-ordinances.jsonl",
+      "name": "us-wui-ordinances.jsonl",
+      "contentUrl": "us-wui-ordinances.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "221228 B",
+      "sha256": "82d88b8b95b858ccaf4e10e65d89a11be405574b6845f1c18c3612efaf9a5b2d"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "us-wui-ordinances",
+      "name": "us-wui-ordinances",
+      "description": "Primary-cited US state and local WUI building-code, defensible-space, and hazard-mapping ordinances.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/ruleId",
+          "name": "ruleId",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "ruleId"
+            }
+          },
+          "description": "Stable identifier for this tracked WUI ordinance or code record"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/placeId",
+          "name": "placeId",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "placeId"
+            }
+          },
+          "description": "Normalized jurisdiction identifier (state or local place node)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/parentPlaceId",
+          "name": "parentPlaceId",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "parentPlaceId"
+            }
+          },
+          "description": "Parent state placeId for local county/city/district ordinances"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/regionGroup",
+          "name": "regionGroup",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "regionGroup"
+            }
+          },
+          "description": "Regional grouping (pacific-northwest, california, southwest, mountain-west, colorado-front-range, south-east, etc.)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/jurisdictionName",
+          "name": "jurisdictionName",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "jurisdictionName"
+            }
+          },
+          "description": "Human-readable name of the state, county, city, or fire district"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/jurisdictionKind",
+          "name": "jurisdictionKind",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "jurisdictionKind"
+            }
+          },
+          "description": "Jurisdiction level (state, county, city, fire-district, etc.)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/title",
+          "name": "title",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "title"
+            }
+          },
+          "description": "Title of the tracked WUI ordinance, code adoption, or defensible-space rule"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/domain",
+          "name": "domain",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "domain"
+            }
+          },
+          "description": "Primary regulatory domain (building-code, defensible-space, zoning-map, insurance-disclosure, etc.)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/stage",
+          "name": "stage",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "stage"
+            }
+          },
+          "description": "Lifecycle stage (active, adopted-pending-effective, proposed, repealed-or-superseded, etc.)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/statusLabel",
+          "name": "statusLabel",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "statusLabel"
+            }
+          },
+          "description": "Short human-readable status and effective-date summary"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/ordinanceOrRef",
+          "name": "ordinanceOrRef",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "ordinanceOrRef"
+            }
+          },
+          "description": "Official ordinance number, statute citation, or model code reference"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/effectiveDate",
+          "name": "effectiveDate",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "effectiveDate"
+            }
+          },
+          "description": "Effective date (ISO YYYY-MM-DD) where established by statute or ordinance"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/zone0FenceRule",
+          "name": "zone0FenceRule",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "zone0FenceRule"
+            }
+          },
+          "description": "Cited 0-5 foot Zone 0 perimeter or noncombustible fence requirement, where enacted"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/nextMilestone",
+          "name": "nextMilestone",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "nextMilestone"
+            }
+          },
+          "description": "Upcoming scheduled statutory or rulemaking milestone, where applicable"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/plainEnglishSummary",
+          "name": "plainEnglishSummary",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "plainEnglishSummary"
+            }
+          },
+          "description": "Primary-sourced plain-language summary of scope and triggers"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/primarySourceTitle",
+          "name": "primarySourceTitle",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "primarySourceTitle"
+            }
+          },
+          "description": "Title of the primary official source document"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/primarySourcePublisher",
+          "name": "primarySourcePublisher",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "primarySourcePublisher"
+            }
+          },
+          "description": "Issuing government agency, legislature, or fire authority"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/primarySourceUrl",
+          "name": "primarySourceUrl",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "primarySourceUrl"
+            }
+          },
+          "description": "URL of the primary official source document"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/sourceCount",
+          "name": "sourceCount",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "sourceCount"
+            }
+          },
+          "description": "Total number of primary source citations attached in the lossless JSONL record"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/lastChecked",
+          "name": "lastChecked",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "lastChecked"
+            }
+          },
+          "description": "ISO date the official ordinance status was last verified"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "us-wui-ordinances/placePage",
+          "name": "placePage",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "us-wui-ordinances.csv"
+            },
+            "extract": {
+              "column": "placePage"
+            }
+          },
+          "description": "Canonical place briefing page on FireApproved.com"
+        }
+      ],
+      "key": {
+        "@id": "us-wui-ordinances/ruleId"
+      }
+    }
+  ]
+}

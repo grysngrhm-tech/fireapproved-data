@@ -1,8 +1,13 @@
 # Plant flammability evidence directory
 
-The full FireApproved plant directory as machine-readable evidence records:
-3,801 plants carrying 27,007 flammability evidence rows, plus the source
-registry those rows are attributed to.
+The FireApproved plant flammability citation corpus as machine-readable
+evidence records: **3,848 taxa**
+carrying **30,240 cited
+flammability evidence rows** from **204 registered
+primary sources**, paired with **1,081
+USFS FEIS fire-ecology assertions** across **430 species**
+and **1,302
+source-attributed maintenance assertions** across **1,058 plants**.
 
 FireApproved issues no ratings of its own. Each plant's classification is
 computed from the evidence rows by a published method — majority direction by
@@ -14,29 +19,43 @@ registry, so you can recompute or re-weigh it yourself.**
   JSON twin where the `.json` replaces the page's trailing slash, so
   `/plants/{id}/` is served as JSON at `/plants/{id}.json`.
 - **Methodology:** https://fireapproved.com/methodology/
-- **Records:** 3,801 plants carrying 26,878 flammability evidence rows, and
-  112 registered sources.
-- **Coverage:** source documents dated 1968 through 2026-08-25
-  (23,103 of 26,878 rows carry a document date). 112 sources in the
-  United States, Europe, the Mediterranean, Australia, New Zealand,
-  South America, and other named regions. Not a global flora census.
-- **Published copies (v2026.08.25):**
-  [Zenodo DOI 10.5281/zenodo.22099746](https://doi.org/10.5281/zenodo.22099746)
+- **Records (`v2026.12.15`):** 3,848 taxa,
+  30,240 flammability evidence rows,
+  204 registered sources,
+  1,081 FEIS fire-ecology assertions,
+  1,302 maintenance assertions.
+- **Coverage:** source documents dated 1968 through 2026-12-15
+  (23,404 of 30,240 rows carry a document date).
+  204 sources across the United States, Europe, the
+  Mediterranean, Australia, New Zealand, South America, and other named regions.
+  Not a global flora census.
+- **Published copies (evergreen Concept DOI):**
+  [Zenodo DOI 10.5281/zenodo.22099745](https://doi.org/10.5281/zenodo.22099745)
   · [Hugging Face](https://huggingface.co/datasets/fireapproved/plants-evidence)
   · [Kaggle](https://www.kaggle.com/datasets/fireapproved/plants-evidence)
-  · [Wikidata Q141177673](https://www.wikidata.org/wiki/Q141177673)
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `plants-evidence.csv` | **Start here.** One row per evidence row (26,878), flattened and ready to load. Carries the plant's canonical URL on every row. |
-| `plants-evidence.jsonl` | Lossless. One line per plant, each the plant's published record, including fields the flat table drops (photo metadata, common names, identifiers, review notes, and the typed range, status, hardiness and maintenance assertions). Three runtime-only keys the site uses to answer place questions in the browser (`localAssessmentInputs`, `localAssessmentContract`, `legacyCompatibilityProjection`) are withheld: they are machinery, not cited facts, and they were 42% of the payload. |
-| `plant-sources.csv` | The source registry, one row per source (112). |
-| `plant-sources.json` | The same registry, lossless, keyed by slug — editions stay an array. |
-| `croissant.json` | Croissant 1.1 metadata (what Hugging Face and Kaggle read). Validated with `mlcroissant validate --jsonld`. |
+| `plants-evidence.csv` | **Start here.** One row per flammability evidence row (30,240), flattened and ready to load. Carries the plant's `canonicalUrl` and `sourcePage` on every row. |
+| `plant-sources.csv` | The primary source registry, one row per source (204). Join key is `slug`. |
+| `plants-feis.csv` | Grounded USFS Fire Effects Information System (FEIS) species fire-ecology assertions (1,081 rows across 430 species). |
+| `plants-maintenance.csv` | Source-attributed flammability maintenance assertions — pruning, irrigation, debris removal, spacing (1,302 rows across 1,058 plants). |
+| `plants-evidence.jsonl` | Structured per-plant records strictly scoped to botanical taxonomy, flammability evidence & traits, USFS FEIS fire ecology, and maintenance assertions. |
+| `plant-sources.json` | Lossless source registry keyed by `slug` (preserves `editions` arrays and SHA-256 acquisition metadata). |
+| `croissant.json` | MLCommons Croissant 1.1 metadata describing all four CSV RecordSets and foreign-key joins. |
 
-Join `plants-evidence.source` to `plant-sources.slug`.
+Join `plants-evidence.source`, `plants-feis.source`, and `plants-maintenance.source` to `plant-sources.slug`.
+
+### Intentional scope boundary (what lives exclusively on FireApproved.com)
+
+To keep this archive strictly focused on reproducible scientific flammability
+evidence, horticultural shopping metadata (USDA hardiness zones, sun/water/mature
+size, [Swap My Yard](https://fireapproved.com/grow/swap/) replacement rankings,
+nursery cultivar trade aliases), state distribution/invasive checklists, verified
+photographs, and record essays are intentionally excluded from this mirror and
+remain exclusively on [fireapproved.com](https://fireapproved.com/plants/).
 
 ## How to reproduce a classification
 
@@ -64,16 +83,16 @@ Join `plants-evidence.source` to `plant-sources.slug`.
 | `recommendation` | User-facing resolution: `on-list`, `avoid`, `candidate`, `conflict` |
 | `canonicalUrl` | The plant's page on FireApproved.com |
 | `source` | Registry slug this row is attributed to — joins to `plant-sources.slug` |
-| `sourcePage` | The page for that source on FireApproved.com, listing everything else it rated. Distinct from `canonicalUrl`, which is the plant |
-| `original` | **Two meanings.** When it names a registry slug (580 rows), it is a chain-to-root pointer and the row's tier and lineage resolve through it. Otherwise (19,507 rows) it is a bibliographic citation key for the primary study named by a compilation, and the row resolves through `source`. |
+| `sourcePage` | The page for that source on FireApproved.com, listing everything else it rated |
+| `original` | **Two meanings.** When it names a registry slug (684 rows), it is a chain-to-root pointer and tier/lineage resolve through it. Otherwise (19,507 rows) it is a bibliographic citation key named by a compilation, and the row resolves through `source`. |
 | `via` | The intermediate that republished the claim, where one is recorded |
 | `verdict` | Normalised direction: `recommend`, `avoid`, `mid`, and similar |
 | `verdictRaw` | **The source's own wording of its finding** |
 | `claims` | Supporting statements extracted from the source, pipe-separated |
 | `claimOriginal` | The claim in the original language where the source is not English |
-| `score` | The source's own numeric score, where it published one — scales are **not** interchangeable between sources |
+| `score` | The source's own numeric score, where published — scales are **not** interchangeable between sources |
 | `plantPart` | What was tested or observed (foliage, litter, whole plant) |
-| `condition` | Stated condition, e.g. `irrigated` — a rating can be conditional on it |
+| `condition` | Stated condition, e.g. `irrigated`, `green`, `cured`, `drought-stressed` |
 | `sourcePlacement` | The source's own placement rule, in its own zone vocabulary |
 | `edition`, `documentDate` | Which edition of the source, and its date |
 | `sourceUrl` | The source document itself |
@@ -86,10 +105,10 @@ Join `plants-evidence.source` to `plant-sources.slug`.
 | `slug` | Join key |
 | `name`, `publisher`, `url` | The document, who published it, where it is |
 | `region` | Geographic scope the source speaks to |
-| `tier` | Evidence tier. Tier 1 sources classify; others corroborate. Unset where the source states no method (6 of 112) |
+| `tier` | Evidence tier. Tier 1 sources classify; others corroborate. Unset where the source states no method or is a reference-only source (30 of 204) |
 | `evidenceKind` | `lab-tested`, `field-trial`, `post-fire-survey`, `expert-curated`, and similar |
 | `lineage` | The root this source's findings trace to. Sources sharing a lineage are **not** independent |
-| `editions` | Editions and dates, flattened; intact as an array in the JSON |
+| `editions` | Editions and dates, flattened; intact as an array in `plant-sources.json` |
 | `canonicalUrl` | The source's page on FireApproved.com, listing every plant it covers |
 | `scaleNotes` | How the source's own scale was mapped to a verdict — read this before comparing scores across sources |
 | `notes` | Reconciliation decisions, held rows, and honest gaps |
@@ -98,15 +117,12 @@ Join `plants-evidence.source` to `plant-sources.slug`.
 
 - **Not a planting permit.** Evidence about a plant is not permission to plant
   it anywhere; [Zone 0](https://fireapproved.com/glossary/zone-0/) is
-  noncombustible regardless of any plant's class.
-- **No plant is fireproof.** Condition, maintenance and placement govern.
-- **Scores are not comparable across sources.** Each source's scale is its
-  own; `scaleNotes` says how it was read.
-- Photo fields in the JSONL are metadata only (attribution and source URLs);
-  the images are not included and are not CC BY.
+  noncombustible regardless of species.
+- **Not a rating issued by FireApproved.** Classifications are computed from
+  the rows here by a published rule.
 
 **Citation:** FireApproved.com (2026). *Plant flammability evidence directory*
-[Data set]. https://fireapproved.com/plants/ — CC BY 4.0.
+(Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.22099745 — CC BY 4.0.
 
 - **License:** CC BY 4.0 — see the repository [LICENSE](../../LICENSE.md).
 
@@ -131,17 +147,23 @@ It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
   One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/), cited to the
-  ordinance rather than to a summary of it.
+  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
+  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
-  or [by the source that rated it](https://fireapproved.com/plants/source/), and
-  grouped for a place on [Grow](https://fireapproved.com/grow/).
-- 🏠 **[Materials](https://fireapproved.com/materials/)** — the vents, siding,
-  decking, windows and roofing that are actually listed and tested, with the
-  [standards](https://fireapproved.com/standards/) behind them and a
-  [lapse log](https://fireapproved.com/materials/lapse-log/) for listings that
-  have expired. [Build](https://fireapproved.com/build/) walks the house by
+  or [by the source that rated it](https://fireapproved.com/plants/source/),
+  grouped for a place on [Grow](https://fireapproved.com/grow/), paired with
+  [Swap My Yard](https://fireapproved.com/grow/swap/) replacements and a free
+  [embeddable plant lookup](https://fireapproved.com/embed/plant-check/) for
+  Firewise committees.
+- 🏠 **[Materials](https://fireapproved.com/materials/)** — the
+  [vents](https://fireapproved.com/build/vents/), siding, decking, windows and
+  roofing in our [curated catalog](https://fireapproved.com/materials/catalog/)
+  that are actually listed and tested, with
+  [standards](https://fireapproved.com/standards/) ([IWUIC](https://fireapproved.com/standards/iwuic/),
+  [CAL FIRE BML](https://fireapproved.com/standards/cal-fire-bml/)) behind them
+  and a [lapse log](https://fireapproved.com/materials/lapse-log/) for listings
+  that have expired. [Build](https://fireapproved.com/build/) walks the house by
   assembly.
 - 📚 **[Learn](https://fireapproved.com/learn/)** — plain-language answers,
   from [where to start](https://fireapproved.com/guides/hardening-ladder/) to
@@ -156,14 +178,6 @@ It covers the whole decision, not just the planting list:
 [the plant directory](https://fireapproved.com/plants/) ·
 [the materials directory](https://fireapproved.com/materials/) ·
 [how this is built](https://fireapproved.com/methodology/)
-
-> **Changed since the 2026-08-25 snapshot.** The site reorganized around
-> location on 2026-08-26. `/states/`, `/plants/state/` and `/plants/zone/` are
-> gone; [`/places/`](https://fireapproved.com/places/) is the state trunk, and
-> [Build](https://fireapproved.com/build/), [Grow](https://fireapproved.com/grow/)
-> and [Learn](https://fireapproved.com/learn/) are the three branches off it.
-> Record URLs in the data files (`/plants/{id}/`, `/materials/{id}/`) did not
-> move, so rows published against the earlier snapshot still resolve.
 
 ### Why this data is worth citing
 

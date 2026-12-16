@@ -51,12 +51,12 @@
   },
   "@type": "sc:Dataset",
   "name": "Plant flammability evidence directory",
-  "description": "3801 plants carrying 27007 cited flammability evidence rows, plus the 130-source registry they are attributed to. Each row keeps the source's own wording of its finding, the edition, and the date the document was read. Classifications are computed from the evidence by a published rule, so they can be reproduced.",
+  "description": "3848 taxa carrying 30240 cited flammability evidence rows from 204 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/plants/",
-  "version": "2026.08.25",
-  "datePublished": "2026-08-25",
+  "version": "2026.12.15",
+  "datePublished": "2026-12-15",
   "creator": {
     "@type": "Organization",
     "name": "FireApproved",
@@ -84,17 +84,8 @@
       "name": "plants-evidence.csv",
       "contentUrl": "plants-evidence.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "20550153 B",
-      "sha256": "a8b1c2cf3e2b897c6a17ba2f5c8b3e592ac59435c43844c511e7b959617994af"
-    },
-    {
-      "@type": "cr:FileObject",
-      "@id": "plants-evidence.jsonl",
-      "name": "plants-evidence.jsonl",
-      "contentUrl": "plants-evidence.jsonl",
-      "encodingFormat": "application/jsonl",
-      "contentSize": "30775933 B",
-      "sha256": "d87ee575f13a41f4825783e13fe5529ab12da87bb7d9e29f5189ad9b79c19857"
+      "contentSize": "21843463 B",
+      "sha256": "4a4178087127e4ccfeda9c07c906bc59dbfcf5155ea71a67ad36a0825dffa30d"
     },
     {
       "@type": "cr:FileObject",
@@ -102,8 +93,35 @@
       "name": "plant-sources.csv",
       "contentUrl": "plant-sources.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "142640 B",
-      "sha256": "674f3f19ea175095ca88b05a82fa34c20927e1b062e668e3c5ab028494a80177"
+      "contentSize": "194355 B",
+      "sha256": "8a2e5746b9f8818617bcc3efc54d1fb04e60f100d8952c458e5ef6b5d05eefd2"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "plants-feis.csv",
+      "name": "plants-feis.csv",
+      "contentUrl": "plants-feis.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "482203 B",
+      "sha256": "d3e1f16780817c93418d6c910f02fbd26a90c919118044b20e9e75d86dbf1003"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "plants-maintenance.csv",
+      "name": "plants-maintenance.csv",
+      "contentUrl": "plants-maintenance.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "474188 B",
+      "sha256": "9c1cd217c143958ed2ef796f8c4cec8b571efa371fac4932e54017ccaa32e940"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "plants-evidence.jsonl",
+      "name": "plants-evidence.jsonl",
+      "contentUrl": "plants-evidence.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "22876728 B",
+      "sha256": "891c512e590046f50f24210246b23ff3cbfaee50d6be75491550ecd31a2cd818"
     },
     {
       "@type": "cr:FileObject",
@@ -111,8 +129,8 @@
       "name": "plant-sources.json",
       "contentUrl": "plant-sources.json",
       "encodingFormat": "application/json",
-      "contentSize": "265144 B",
-      "sha256": "ad27ddb0e965f21e25899846114431f96b452ba96c50a116926efe825746a913"
+      "contentSize": "392897 B",
+      "sha256": "c5ca085c90f48df34a644755c78f8cd98d5d83c191bd09ca91cca692a6c34f84"
     }
   ],
   "recordSet": [
@@ -694,6 +712,392 @@
       "key": {
         "@id": "plant-sources/slug"
       }
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "plants-feis",
+      "name": "plants-feis",
+      "description": "USFS Fire Effects Information System (FEIS) species fire-ecology assertions, joined by plantId and source = usfs-feis.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/plantId",
+          "name": "plantId",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "plantId"
+            }
+          },
+          "description": "Stable plant id; joins to plants-evidence.plantId"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/scientificName",
+          "name": "scientificName",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "scientificName"
+            }
+          },
+          "description": "Name as the directory files it"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/canonicalUrl",
+          "name": "canonicalUrl",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "canonicalUrl"
+            }
+          },
+          "description": "The plant's page on FireApproved.com"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/source",
+          "name": "source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "source"
+            }
+          },
+          "description": "Registry slug (usfs-feis) — joins to plant-sources.slug",
+          "references": {
+            "field": {
+              "@id": "plant-sources/slug"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/sourceRecordId",
+          "name": "sourceRecordId",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "sourceRecordId"
+            }
+          },
+          "description": "Official USFS FEIS species review code (e.g. ABIBAL)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/sourceTaxon",
+          "name": "sourceTaxon",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "sourceTaxon"
+            }
+          },
+          "description": "Scientific name printed on the USFS FEIS species review"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/taxonMatch",
+          "name": "taxonMatch",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "taxonMatch"
+            }
+          },
+          "description": "How the FEIS review was matched (exact-scientific-name)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/reviewTitle",
+          "name": "reviewTitle",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "reviewTitle"
+            }
+          },
+          "description": "Title of the USFS FEIS species review"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/reviewWritten",
+          "name": "reviewWritten",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "reviewWritten"
+            }
+          },
+          "description": "Year/month the FEIS review was written"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/pageLastUpdated",
+          "name": "pageLastUpdated",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "pageLastUpdated"
+            }
+          },
+          "description": "Last updated date printed on the FEIS species review page"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/sourceUrl",
+          "name": "sourceUrl",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "sourceUrl"
+            }
+          },
+          "description": "Canonical USFS FEIS species review URL"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/dimension",
+          "name": "dimension",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "dimension"
+            }
+          },
+          "description": "Fire-ecology dimension (immediate-fire-effect, postfire-response, fuels, management, fire-regime)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/section",
+          "name": "section",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "section"
+            }
+          },
+          "description": "Named section heading within the USFS FEIS species review"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-feis/statement",
+          "name": "statement",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-feis.csv"
+            },
+            "extract": {
+              "column": "statement"
+            }
+          },
+          "description": "Grounded fire-ecology assertion extracted from the named FEIS section"
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "plants-maintenance",
+      "name": "plants-maintenance",
+      "description": "Source-attributed flammability maintenance assertions (pruning, irrigation, debris removal, spacing), joined by plantId and source.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/plantId",
+          "name": "plantId",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "plantId"
+            }
+          },
+          "description": "Stable plant id; joins to plants-evidence.plantId"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/scientificName",
+          "name": "scientificName",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "scientificName"
+            }
+          },
+          "description": "Name as the directory files it"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/canonicalUrl",
+          "name": "canonicalUrl",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "canonicalUrl"
+            }
+          },
+          "description": "The plant's page on FireApproved.com"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/practice",
+          "name": "practice",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "practice"
+            }
+          },
+          "description": "Maintenance practice category (pruning, irrigation, debris-removal, spacing, mulching, etc.)"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/statement",
+          "name": "statement",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "statement"
+            }
+          },
+          "description": "Source-attributed maintenance assertion for managing flammability"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/source",
+          "name": "source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "source"
+            }
+          },
+          "description": "Registry slug this maintenance assertion is attributed to — joins to plant-sources.slug",
+          "references": {
+            "field": {
+              "@id": "plant-sources/slug"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/sourcePage",
+          "name": "sourcePage",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "sourcePage"
+            }
+          },
+          "description": "The page for that source on FireApproved.com"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/sourcePlacement",
+          "name": "sourcePlacement",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "sourcePlacement"
+            }
+          },
+          "description": "Exact column, table, or page location inside the source document"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/sourceVersion",
+          "name": "sourceVersion",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "sourceVersion"
+            }
+          },
+          "description": "Edition or archive version of the source document"
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "plants-maintenance/asOf",
+          "name": "asOf",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "plants-maintenance.csv"
+            },
+            "extract": {
+              "column": "asOf"
+            }
+          },
+          "description": "Date the source assertion was verified, where recorded"
+        }
+      ]
     }
   ]
 }
