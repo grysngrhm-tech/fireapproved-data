@@ -7,6 +7,42 @@ source of truth; each entry here says what changed in the mirror.
 Versions are dated snapshots (`YYYY.MM.DD`), matching `version` in
 `datapackage.json` and `dataset.jsonld`.
 
+## 2026.12.15 — Core 3 Citation Pillars
+
+Refocused the public CC BY 4.0 mirrors around three high-authority,
+primary-sourced scientific and statutory citation pillars — with evergreen
+Zenodo Concept DOIs, validated MLCommons Croissant 1.1 manifests, and starter
+Jupyter notebooks for every dataset:
+
+- **`plants-evidence` (v2)** — [Concept DOI 10.5281/zenodo.22099745](https://doi.org/10.5281/zenodo.22099745)
+  · [Hugging Face](https://huggingface.co/datasets/fireapproved/plants-evidence)
+  · [Kaggle](https://www.kaggle.com/datasets/fireapproved/plants-evidence):
+  Expanded to **3,848 taxa**, **30,240 flammability evidence rows** across
+  **204 registered primary sources** (`90.7%` SHA-256 archived), plus two new
+  flat companion tables: **`plants-feis.csv`** (`1,081` USFS FEIS fire-ecology
+  assertions across `430` species) and **`plants-maintenance.csv`** (`1,302`
+  source-attributed maintenance assertions across `1,058` plants). Strictly
+  scoped `plants-evidence.jsonl` (`-25.4%`, `22.8 MB`) to taxonomy,
+  flammability evidence & traits, FEIS, and maintenance; horticultural Swap My
+  Yard traits, cultivar aliases, verified photographs, and record essays remain
+  exclusively on FireApproved.com.
+- **`us-wui-ordinances` (NEW v1)** — [Concept DOI 10.5281/zenodo.25277511](https://doi.org/10.5281/zenodo.25277511)
+  · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances)
+  · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances):
+  Graduated the 5-row Oregon R327 subset into a national tracker of **125
+  primary-cited US state and local WUI building-code, defensible-space, Zone 0,
+  and hazard-mapping ordinances** across `23` states and `50` local/regional
+  jurisdictions (`us-wui-ordinances.csv` + lossless `us-wui-ordinances.jsonl`).
+- **`osfm-bml-censuses`** — [Concept DOI 10.5281/zenodo.22099755](https://doi.org/10.5281/zenodo.22099755)
+  · [Hugging Face](https://huggingface.co/datasets/fireapproved/osfm-bml-censuses)
+  · [Kaggle](https://www.kaggle.com/datasets/fireapproved/osfm-bml-censuses):
+  Retained as the pure frozen 276-listing / 16-category CAL FIRE OSFM census;
+  refreshed Croissant 1.1, README, and added starter EDA notebook
+  `explore-osfm-bml.ipynb`.
+- **Hygiene:** Stripped deleted Wikidata Q-IDs (`Q141177673`/`Q141177780`),
+  switched `CITATION.cff` and READMEs to evergreen Concept DOIs, and added
+  reproducible starter notebooks across all three datasets.
+
 ## 2026.08.25 (published copies)
 
 The two submitable datasets now have live registry records. The GitHub
