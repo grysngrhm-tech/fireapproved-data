@@ -15,6 +15,9 @@ identifiers:
     value: 10.5281/zenodo.22099755
     description: CAL FIRE OSFM Building Materials Listing — WUI category censuses (Zenodo Concept DOI)
   - type: doi
+    value: 10.5281/zenodo.25397711
+    description: US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities (Zenodo Concept DOI)
+  - type: doi
     value: 10.5281/zenodo.25277511
     description: US Wildland-Urban Interface (WUI) ordinances & code tracker (Zenodo Concept DOI)
 abstract: >-

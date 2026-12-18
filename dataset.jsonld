@@ -86,7 +86,8 @@
       "description": "Typed statutory and regulatory dataset across 51 US states: 93 wildfire construction-code applications, 89 defensible-space laws, 43 state wildfire insurance programs, 31 regional/fire-district authorities, 460 local/authority planting-law assertions, 159 G6 jurisdiction review receipts, and 153 WUI building-component requirements, generated directly from FireApproved's primary-cited law collections with explicit scope predicates and verification dates.",
       "url": "https://fireapproved.com/places/",
       "mainEntityOfPage": "https://fireapproved.com/places/",
-      "citation": "FireApproved.com (2026). US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities (Version 2.0.0 / 2026.12.18) [Data set]. https://fireapproved.com/places/",
+      "identifier": "https://doi.org/10.5281/zenodo.25397711",
+      "citation": "FireApproved.com (2026). US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities (Version 2.0.0 / 2026.12.18) [Data set]. https://doi.org/10.5281/zenodo.25397711",
       "keywords": [
         "wildfire",
         "defensible space",

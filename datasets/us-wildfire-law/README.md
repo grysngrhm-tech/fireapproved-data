@@ -208,7 +208,7 @@ Join `construction-applications.authorityId` and `defensible-space.authorityId` 
   local row is earned by a verified primary source document.
 
 **Citation:** FireApproved.com (2026). *US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities*
-(Version 2.0.0 / 2026.12.18) [Data set]. https://fireapproved.com/places/ — CC BY 4.0.
+(Version 2.0.0 / 2026.12.18) [Data set]. https://doi.org/10.5281/zenodo.25397711 — CC BY 4.0.
 
 - **License:** CC BY 4.0 — see the repository [LICENSE](../../LICENSE.md).
 
