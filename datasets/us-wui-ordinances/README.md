@@ -2,8 +2,8 @@
 
 Primary-cited tracking dataset of **125 state and local
 wildfire building-code, defensible-space, Zone 0, and hazard-mapping ordinances**
-across **23 US states** and
-**50 local jurisdictions**
+across **25 US states** and
+**74 local jurisdictions**
 (counties, cities, and fire districts), compiled by
 [FireApproved.com](https://fireapproved.com/places/).
 
@@ -13,11 +13,17 @@ explicit verification date (`lastChecked`). Active ordinances, adopted rules
 pending a future effective date, and pending proposals are strictly separated via
 the `stage` field so proposals never contaminate active-code determinations.
 
+> **Looking for normalized statutory tables?** As of contract `v2.0.0`,
+> structured construction-code applications, defensible-space laws, state wildfire
+> insurance programs, and special-district authorities live in their own typed
+> dataset: [`datasets/us-wildfire-law/`](../us-wildfire-law/). This folder stays
+> strictly focused on the rulemaking and ordinance lifecycle tracker.
+
 - **Canonical pages:** https://fireapproved.com/places/ (state & local place briefings,
   each with a JSON twin at `/places/{state}.json` or `/places/{state}/{local}.json`)
 - **Methodology:** https://fireapproved.com/methodology/
-- **Records (`v2026.12.15`):** 125 ordinances
-  across 23 states and 50 local jurisdictions.
+- **Records (`v2.0.0` / `v2026.12.18`):** 125 ordinances
+  across 25 states and 74 local jurisdictions.
 - **Published copies:** [Zenodo](https://doi.org/10.5281/zenodo.25277511) · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances)
 
 ## Files
@@ -56,12 +62,12 @@ the `stage` field so proposals never contaminate active-code determinations.
   local row is earned by a verified primary source document.
 
 **Citation:** FireApproved.com (2026). *US Wildland-Urban Interface (WUI) ordinances & code tracker*
-(Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.25277511 — CC BY 4.0.
+(Version 2.0.0 / 2026.12.18) [Data set]. https://doi.org/10.5281/zenodo.25277511 — CC BY 4.0.
 
 - **License:** CC BY 4.0 — see the repository [LICENSE](../../LICENSE.md).
 
-The live site is the source of truth. This mirror is rebuilt from the built
-site by `scripts/build-data-mirror.mjs` in the fireapproved-com repository.
+The live site is the source of truth. This mirror is rebuilt from the primary
+content collections by `scripts/build-data-mirror.mjs` in the fireapproved-com repository.
 
 <!-- about:start -->
 

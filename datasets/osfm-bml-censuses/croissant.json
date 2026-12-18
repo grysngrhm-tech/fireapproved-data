@@ -55,8 +55,8 @@
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/data/",
-  "version": "2026.12.15",
-  "datePublished": "2026-12-15",
+  "version": "2.0.0",
+  "datePublished": "2026-12-18",
   "creator": {
     "@type": "Organization",
     "name": "FireApproved",
@@ -93,8 +93,8 @@
       "name": "osfm-bml-censuses.jsonl",
       "contentUrl": "osfm-bml-censuses.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "126381 B",
-      "sha256": "ea56ccc6b78de5e6882ca3b4335da42a6d9486070a06544b20da7dbf00bb473e"
+      "contentSize": "126379 B",
+      "sha256": "3277f18ece79b89f08a613ca7504f491b87ec0b962f22b7108a00ba1f02c2362"
     }
   ],
   "recordSet": [

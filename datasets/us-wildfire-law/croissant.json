@@ -1,0 +1,1749 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities",
+  "description": "Typed statutory and regulatory dataset across 51 US states: 62 wildfire construction-code applications, 38 defensible-space laws, 43 state wildfire insurance programs, 10 regional/fire-district authorities, 341 local/authority planting-law assertions, and 159 G6 jurisdiction review receipts, generated directly from FireApproved's primary-cited law collections with explicit scope predicates and verification dates.",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://fireapproved.com/places/",
+  "version": "2.0.0",
+  "datePublished": "2026-12-18",
+  "creator": {
+    "@type": "Organization",
+    "name": "FireApproved",
+    "url": "https://fireapproved.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FireApproved",
+    "url": "https://fireapproved.com"
+  },
+  "keywords": [
+    "wildfire",
+    "defensible space",
+    "building codes",
+    "wildland-urban interface",
+    "wildfire insurance",
+    "home hardening",
+    "fire protection districts",
+    "open data"
+  ],
+  "citeAs": "FireApproved.com (2026). US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities (Version 2.0.0) [Data set]. https://fireapproved.com/places/",
+  "sameAs": "https://github.com/grysngrhm-tech/fireapproved-data/tree/main/datasets/us-wildfire-law",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "construction-applications.csv",
+      "name": "construction-applications.csv",
+      "contentUrl": "construction-applications.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "62075 B",
+      "sha256": "785da2095724b94675073620a7dfbdcfd33e584c0775926fc2843fd637ce89c9"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "construction-applications.jsonl",
+      "name": "construction-applications.jsonl",
+      "contentUrl": "construction-applications.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "485758 B",
+      "sha256": "cbcfa8df244455b16c8573dd47d987ee55f85c09d00d3f46fd82a94105edbc13"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "defensible-space.csv",
+      "name": "defensible-space.csv",
+      "contentUrl": "defensible-space.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "83869 B",
+      "sha256": "3136de05c45a85238e9febb1649a82cb0aa254c52011c843d8a2f5aea2b24c16"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "defensible-space.jsonl",
+      "name": "defensible-space.jsonl",
+      "contentUrl": "defensible-space.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "218501 B",
+      "sha256": "7616b22c638bbcdad50250502094ca6a7125e10c4579da45a3ac43d9c6ae08a5"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "insurance-programs.csv",
+      "name": "insurance-programs.csv",
+      "contentUrl": "insurance-programs.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "37881 B",
+      "sha256": "7f30945eeacf97e62404559408f77be31a66eae19cf7ae893af6e0dc33fa39fe"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "insurance-programs.jsonl",
+      "name": "insurance-programs.jsonl",
+      "contentUrl": "insurance-programs.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "74847 B",
+      "sha256": "7a793c52ffd2c8ee38ad6038b553899f60fea54c1ac5421ad5acee5527263f19"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "authorities.csv",
+      "name": "authorities.csv",
+      "contentUrl": "authorities.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "4963 B",
+      "sha256": "614546fb203ab061d47bf41b2952069a9d9e2a8ef955db8a12dfa149a16dc80d"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "authorities.jsonl",
+      "name": "authorities.jsonl",
+      "contentUrl": "authorities.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "13182 B",
+      "sha256": "3fb5c088bd98c3b7de3dac72a3d8b50c7eab0aa09f6caf833271f232bf5a851a"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "local-plant-law.csv",
+      "name": "local-plant-law.csv",
+      "contentUrl": "local-plant-law.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "248228 B",
+      "sha256": "7a264d7c8c5c86853ab19bdb9a14ae8e3c1ec822b0dd9c7cadc7c298971fea9b"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "local-plant-law.jsonl",
+      "name": "local-plant-law.jsonl",
+      "contentUrl": "local-plant-law.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "775343 B",
+      "sha256": "d46062f6c8f09981163cbeace1854e96f8bd87c7c494c51713b45ad6940c9ee2"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "jurisdiction-reviews.csv",
+      "name": "jurisdiction-reviews.csv",
+      "contentUrl": "jurisdiction-reviews.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "68966 B",
+      "sha256": "f2094a7b26bc27ffbd9e56886ae4101008e8b9be8bdf63002312a081afc866c2"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "jurisdiction-reviews.jsonl",
+      "name": "jurisdiction-reviews.jsonl",
+      "contentUrl": "jurisdiction-reviews.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "164306 B",
+      "sha256": "4443f7ebc8a8018538e7b8f043a8d2eaf17666ec3e17cc0910e84c3d399f2ea6"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "construction-applications",
+      "name": "construction-applications",
+      "description": "62 primary-cited US state and local wildfire construction-code applications (building codes, WUI overlays, and typed local amendments). Join authorityId to authorities.authorityId.",
+      "key": {
+        "@id": "construction-applications/applicationId"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/applicationId",
+          "name": "applicationId",
+          "description": "Stable identifier for this wildfire construction-code application record",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "applicationId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/placeId",
+          "name": "placeId",
+          "description": "Normalized FireApproved jurisdiction identifier (state, county, or city node)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "placeId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/jurisdictionName",
+          "name": "jurisdictionName",
+          "description": "Human-readable name of the jurisdiction where this code application is filed",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "jurisdictionName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/authorityId",
+          "name": "authorityId",
+          "description": "Optional G8 special-district or regional authority slug; joins to authorities.authorityId when geographicScope is authority-area",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "authorityId"
+            }
+          },
+          "references": {
+            "field": {
+              "@id": "authorities/authorityId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/instrumentId",
+          "name": "instrumentId",
+          "description": "Identifier of the underlying building code or model WUI standard",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "instrumentId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/title",
+          "name": "title",
+          "description": "Title of the wildfire construction-code application",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/status",
+          "name": "status",
+          "description": "Legal lifecycle status (active, adopted, available-for-local-adoption, administrative)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/geographicScope",
+          "name": "geographicScope",
+          "description": "Territorial reach (statewide, mapped-area, incorporated-boundary, unincorporated-county, authority-area, unknown)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "geographicScope"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/adoptedOn",
+          "name": "adoptedOn",
+          "description": "ISO YYYY-MM-DD adoption date, where established by primary source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "adoptedOn"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/effectiveOn",
+          "name": "effectiveOn",
+          "description": "ISO YYYY-MM-DD effective date, where established by primary source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "effectiveOn"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/requirementCoverage",
+          "name": "requirementCoverage",
+          "description": "Degree of requirement normalization against FireApproved catalog semantics (none, partial, complete)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "requirementCoverage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/requirementCount",
+          "name": "requirementCount",
+          "description": "Count of joined normalized building-component requirements in requirementIds",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "requirementCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/localAmendmentCount",
+          "name": "localAmendmentCount",
+          "description": "Count of typed local amendment rows (G7) attached in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "localAmendmentCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/unresolvedPredicates",
+          "name": "unresolvedPredicates",
+          "description": "Pipe-separated parcel- or project-level conditions that require local verification (e.g. official-hazard-map, project-type)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "unresolvedPredicates"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/mapStatus",
+          "name": "mapStatus",
+          "description": "Official hazard/boundary map status (linked-official-tool, declared-authority-wide, official-map-required-not-located)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "mapStatus"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/mapUrl",
+          "name": "mapUrl",
+          "description": "URL of the linked official hazard or boundary map, where published",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "mapUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/scopeSummary",
+          "name": "scopeSummary",
+          "description": "Primary-sourced plain-language summary of applicability and scope",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "scopeSummary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/primarySourceTitle",
+          "name": "primarySourceTitle",
+          "description": "Title of the primary official statute, ordinance, or code document",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "primarySourceTitle"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/primarySourcePublisher",
+          "name": "primarySourcePublisher",
+          "description": "Issuing government agency, legislature, or building authority",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "primarySourcePublisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/primarySourceUrl",
+          "name": "primarySourceUrl",
+          "description": "URL of the primary official source document",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "primarySourceUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/supportingSourceCount",
+          "name": "supportingSourceCount",
+          "description": "Count of additional supporting primary source citations in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "supportingSourceCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/lastVerified",
+          "name": "lastVerified",
+          "description": "ISO YYYY-MM-DD date the primary source record was last verified",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "lastVerified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "construction-applications/placePage",
+          "name": "placePage",
+          "description": "Canonical place briefing page on FireApproved.com",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "construction-applications.csv"
+            },
+            "extract": {
+              "column": "placePage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "defensible-space",
+      "name": "defensible-space",
+      "description": "38 primary-cited US state and local defensible-space and hazardous-vegetation ordinances (strictly separated from construction codes per G5). Join authorityId to authorities.authorityId.",
+      "key": {
+        "@id": "defensible-space/defensibleSpaceId"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/defensibleSpaceId",
+          "name": "defensibleSpaceId",
+          "description": "Stable identifier for this defensible-space or fuel-modification law record",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "defensibleSpaceId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/placeId",
+          "name": "placeId",
+          "description": "Normalized FireApproved jurisdiction identifier (state, county, or city node)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "placeId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/jurisdictionName",
+          "name": "jurisdictionName",
+          "description": "Human-readable name of the jurisdiction where this defensible-space rule is filed",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "jurisdictionName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/authorityId",
+          "name": "authorityId",
+          "description": "Optional G8 special-district or regional authority slug; joins to authorities.authorityId when geographicScope is authority-area",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "authorityId"
+            }
+          },
+          "references": {
+            "field": {
+              "@id": "authorities/authorityId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/instrumentId",
+          "name": "instrumentId",
+          "description": "Identifier of the underlying defensible-space statute, ordinance, or code chapter",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "instrumentId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/title",
+          "name": "title",
+          "description": "Title of the defensible-space or hazardous-vegetation law",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/status",
+          "name": "status",
+          "description": "Legal lifecycle status (active, adopted, available-for-local-adoption)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/geographicScope",
+          "name": "geographicScope",
+          "description": "Territorial reach (statewide, mapped-area, incorporated-boundary, unincorporated-county, authority-area, unknown)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "geographicScope"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/appliesTo",
+          "name": "appliesTo",
+          "description": "Pipe-separated building/parcel lifecycle applicability categories (new-construction, existing-continuous, existing-on-trigger, existing-phased, point-of-sale)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "appliesTo"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/triggers",
+          "name": "triggers",
+          "description": "Pipe-separated statutory triggers for compliance or inspection",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "triggers"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/enforcementAgency",
+          "name": "enforcementAgency",
+          "description": "Primary enforcing fire department, forestry agency, or county/city official",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "enforcementAgency"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/zoneCount",
+          "name": "zoneCount",
+          "description": "Count of structured distance/clearance zone bands preserved in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "zoneCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/zoneBands",
+          "name": "zoneBands",
+          "description": "Pipe-separated titles of the statutory clearance bands (e.g. Zone 0, 0-30 ft, 30-100 ft)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "zoneBands"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/hasCrossParcelDuty",
+          "name": "hasCrossParcelDuty",
+          "description": "Whether the statute or ordinance imposes a cross-parcel or adjacent-owner clearance duty (G7)",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "hasCrossParcelDuty"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/adoptedOn",
+          "name": "adoptedOn",
+          "description": "ISO YYYY-MM-DD adoption date, where established by primary source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "adoptedOn"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/effectiveOn",
+          "name": "effectiveOn",
+          "description": "ISO YYYY-MM-DD effective date, where established by primary source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "effectiveOn"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/unresolvedPredicates",
+          "name": "unresolvedPredicates",
+          "description": "Pipe-separated parcel- or hazard-zone predicates requiring local verification",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "unresolvedPredicates"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/mapStatus",
+          "name": "mapStatus",
+          "description": "Official hazard/boundary map status, where applicable",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "mapStatus"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/mapUrl",
+          "name": "mapUrl",
+          "description": "URL of the linked official hazard or boundary map, where published",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "mapUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/scopeSummary",
+          "name": "scopeSummary",
+          "description": "Primary-sourced plain-language summary of defensible-space obligations",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "scopeSummary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/primarySourceTitle",
+          "name": "primarySourceTitle",
+          "description": "Title of the primary official statute, ordinance, or regulation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "primarySourceTitle"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/primarySourcePublisher",
+          "name": "primarySourcePublisher",
+          "description": "Issuing government agency, legislature, or fire authority",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "primarySourcePublisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/primarySourceUrl",
+          "name": "primarySourceUrl",
+          "description": "URL of the primary official source document",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "primarySourceUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/supportingSourceCount",
+          "name": "supportingSourceCount",
+          "description": "Count of additional supporting primary source citations in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "supportingSourceCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/lastVerified",
+          "name": "lastVerified",
+          "description": "ISO YYYY-MM-DD date the primary source record was last verified",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "lastVerified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "defensible-space/placePage",
+          "name": "placePage",
+          "description": "Canonical place briefing page on FireApproved.com",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "defensible-space.csv"
+            },
+            "extract": {
+              "column": "placePage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "insurance-programs",
+      "name": "insurance-programs",
+      "description": "43 primary-cited US state wildfire insurance programs (mitigation credit frameworks, residual markets / FAIR Plans, hardening grants, and disclosure mandates; wildfire peril only per G3).",
+      "key": {
+        "@id": "insurance-programs/programId"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/programId",
+          "name": "programId",
+          "description": "Stable identifier for this state wildfire insurance program or statutory framework",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "programId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/placeId",
+          "name": "placeId",
+          "description": "Normalized two-letter state jurisdiction identifier (e.g. us-ca, us-co)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "placeId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/jurisdictionName",
+          "name": "jurisdictionName",
+          "description": "Human-readable US state name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "jurisdictionName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/title",
+          "name": "title",
+          "description": "Official name of the wildfire insurance program, statute, or regulatory framework",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/kind",
+          "name": "kind",
+          "description": "Program classification (mitigation-credit-framework, residual-market, mitigation-grant, disclosure-mandate)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/peril",
+          "name": "peril",
+          "description": "Covered peril — strictly wildfire (non-wildfire wind, hurricane, and flood programs are excluded per G3)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "peril"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/status",
+          "name": "status",
+          "description": "Program status (active, enacted-pending-effective, rule-making)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/statuteOrRule",
+          "name": "statuteOrRule",
+          "description": "Official statute, administrative code section, or regulatory rule citation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "statuteOrRule"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/effectiveOn",
+          "name": "effectiveOn",
+          "description": "ISO YYYY-MM-DD effective date, where established by statute or rule",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "effectiveOn"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/measureCount",
+          "name": "measureCount",
+          "description": "Count of structured statutory mitigation measures preserved in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "measureCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/hasAppealRights",
+          "name": "hasAppealRights",
+          "description": "Whether statutory policyholder appeal or review rights are documented in the JSONL twin",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "hasAppealRights"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/summary",
+          "name": "summary",
+          "description": "Primary-sourced plain-language summary of statutory scope and program structure",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/primarySourceTitle",
+          "name": "primarySourceTitle",
+          "description": "Title of the primary official statute, regulation, or insurance department document",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "primarySourceTitle"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/primarySourcePublisher",
+          "name": "primarySourcePublisher",
+          "description": "Issuing state legislature, insurance department, or statutory residual-market association",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "primarySourcePublisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/primarySourceUrl",
+          "name": "primarySourceUrl",
+          "description": "URL of the primary official source document",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "primarySourceUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/sourceCount",
+          "name": "sourceCount",
+          "description": "Total number of primary source citations preserved in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "sourceCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/lastVerified",
+          "name": "lastVerified",
+          "description": "ISO YYYY-MM-DD date the primary source record was last verified",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "lastVerified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/placePage",
+          "name": "placePage",
+          "description": "Canonical state briefing page on FireApproved.com",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "placePage"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "insurance-programs/insurePage",
+          "name": "insurePage",
+          "description": "Canonical FireApproved /insure/{state}/ briefing page (populated only for statutory mitigation-credit-framework records per G3)",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "insurance-programs.csv"
+            },
+            "extract": {
+              "column": "insurePage"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "authorities",
+      "name": "authorities",
+      "description": "10 overlapping fire protection districts, regional planning agencies, and national scenic area commissions (G8 authority overlays).",
+      "key": {
+        "@id": "authorities/authorityId"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/authorityId",
+          "name": "authorityId",
+          "description": "Stable identifier for this overlapping fire district, regional agency, or scenic commission (G8)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "authorityId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/name",
+          "name": "name",
+          "description": "Official name of the authority or special district",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/kind",
+          "name": "kind",
+          "description": "Authority classification (fire-protection-district, regional-planning-agency, national-scenic-area-commission, special-district)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/placeIds",
+          "name": "placeIds",
+          "description": "Pipe-separated FireApproved jurisdiction identifiers overlapped by this authority (may span state lines)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "placeIds"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/placeCount",
+          "name": "placeCount",
+          "description": "Count of jurisdiction nodes overlapped by this authority",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "placeCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/boundarySourceTitle",
+          "name": "boundarySourceTitle",
+          "description": "Title of the official document or GIS layer establishing the authority boundary",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "boundarySourceTitle"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/boundarySourcePublisher",
+          "name": "boundarySourcePublisher",
+          "description": "Publisher of the boundary source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "boundarySourcePublisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/boundarySourceUrl",
+          "name": "boundarySourceUrl",
+          "description": "URL of the boundary source document",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "boundarySourceUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/officialMapUrl",
+          "name": "officialMapUrl",
+          "description": "URL of the official interactive or downloadable district/agency boundary map, where published",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "officialMapUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/primarySourceTitle",
+          "name": "primarySourceTitle",
+          "description": "Title of the primary official authority source document",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "primarySourceTitle"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/primarySourcePublisher",
+          "name": "primarySourcePublisher",
+          "description": "Publisher of the primary official authority source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "primarySourcePublisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/primarySourceUrl",
+          "name": "primarySourceUrl",
+          "description": "URL of the primary official authority source document",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "primarySourceUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/sourceCount",
+          "name": "sourceCount",
+          "description": "Total number of primary source citations attached in the JSONL twin",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "sourceCount"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "authorities/lastVerified",
+          "name": "lastVerified",
+          "description": "ISO YYYY-MM-DD date the authority record was last verified",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "authorities.csv"
+            },
+            "extract": {
+              "column": "lastVerified"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "local-plant-law",
+      "name": "local-plant-law",
+      "description": "341 primary-cited local jurisdiction and regional authority planting-law assertions (prohibited flammable plants and statutory landscape lists at place and authority grain).",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/plant_id",
+          "name": "plant_id",
+          "description": "Stable FireApproved plant identifier matching the canonical /plants/{plant_id}/ slug",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "plant_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/scientific_name",
+          "name": "scientific_name",
+          "description": "Botanical scientific name as filed in the FireApproved plant directory",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "scientific_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/grain",
+          "name": "grain",
+          "description": "Geographic enforcement grain of the regulatory assertion (place or authority)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "grain"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/place_ids",
+          "name": "place_ids",
+          "description": "Pipe-separated FireApproved jurisdiction identifiers where a place-grain planting rule applies",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "place_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/authority_ids",
+          "name": "authority_ids",
+          "description": "Pipe-separated G8 regional/special-district authority identifiers where an authority-grain planting rule applies",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "authority_ids"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/status",
+          "name": "status",
+          "description": "Regulatory planting status (e.g. prohibited, restricted, adopted-planting-list)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "status"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/authority",
+          "name": "authority",
+          "description": "Issuing municipality, county, or regional agency and ordinance/code citation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "authority"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/source",
+          "name": "source",
+          "description": "Registered plant-source slug for the primary ordinance or official plant list",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/source_url",
+          "name": "source_url",
+          "description": "Primary official URL of the ordinance, municipal code section, or adopted plant list",
+          "dataType": "sc:URL",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "source_url"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "local-plant-law/conditions_summary",
+          "name": "conditions_summary",
+          "description": "Pipe-separated primary-sourced regulatory condition statements (setbacks, zones, permit triggers)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "local-plant-law.csv"
+            },
+            "extract": {
+              "column": "conditions_summary"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "jurisdiction-reviews",
+      "name": "jurisdiction-reviews",
+      "description": "159 G6 primary-sourced jurisdiction dimension review receipts documenting explicit sourced-none determinations across building codes, defensible space, planting law, insurance, and residual markets.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/place_id",
+          "name": "place_id",
+          "description": "Normalized FireApproved jurisdiction identifier (e.g. us-ak, us-wy)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "place_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/place_name",
+          "name": "place_name",
+          "description": "Human-readable name of the reviewed jurisdiction",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "place_name"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/dimension",
+          "name": "dimension",
+          "description": "Reviewed geographic law dimension (building-code, defensible-space, planting-law, insurance-framework, residual-market, official-map)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "dimension"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/result",
+          "name": "result",
+          "description": "Explicit review determination (sourced-none when primary sources confirm no statewide law or pool exists)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "result"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/summary",
+          "name": "summary",
+          "description": "Primary-sourced plain-language summary of the reviewed determination",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/checked_on",
+          "name": "checked_on",
+          "description": "ISO YYYY-MM-DD date the primary sources for this review receipt were checked",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "checked_on"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "jurisdiction-reviews/source_urls",
+          "name": "source_urls",
+          "description": "Pipe-separated official URLs consulted to establish this review determination",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "jurisdiction-reviews.csv"
+            },
+            "extract": {
+              "column": "source_urls"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

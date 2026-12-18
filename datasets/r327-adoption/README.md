@@ -1,10 +1,11 @@
 # ORSC R327 local adoption (legacy subset)
 
-> **Graduated to [`us-wui-ordinances`](../us-wui-ordinances/).** This 5-row
-> Oregon subset is retained here for link stability; use
+> **Graduated to [`us-wildfire-law`](../us-wildfire-law/) and [`us-wui-ordinances`](../us-wui-ordinances/).**
+> This 5-row Oregon subset is retained here for link stability; use
+> [`datasets/us-wildfire-law/`](../us-wildfire-law/) for normalized statutory
+> construction-code and defensible-space tables, and
 > [`datasets/us-wui-ordinances/`](../us-wui-ordinances/) for the full
-> **125-ordinance** national US WUI code &
-> defensible-space tracker.
+> **125-ordinance** national US WUI tracker.
 
 - **Canonical page:** https://fireapproved.com/data/r327-adoption/
 - **Records:** 5 municipalities.

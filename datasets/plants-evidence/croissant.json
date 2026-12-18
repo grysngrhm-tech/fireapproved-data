@@ -51,12 +51,12 @@
   },
   "@type": "sc:Dataset",
   "name": "Plant flammability evidence directory",
-  "description": "3848 taxa carrying 30240 cited flammability evidence rows from 204 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+  "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/plants/",
-  "version": "2026.12.15",
-  "datePublished": "2026-12-15",
+  "version": "2.0.0",
+  "datePublished": "2026-12-18",
   "creator": {
     "@type": "Organization",
     "name": "FireApproved",
@@ -84,8 +84,8 @@
       "name": "plants-evidence.csv",
       "contentUrl": "plants-evidence.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "21843463 B",
-      "sha256": "4a4178087127e4ccfeda9c07c906bc59dbfcf5155ea71a67ad36a0825dffa30d"
+      "contentSize": "21851335 B",
+      "sha256": "bef0a46e6a2e23bf4e3ef746d4da05d0dd76610306e77a567056e0f20692628e"
     },
     {
       "@type": "cr:FileObject",
@@ -93,8 +93,8 @@
       "name": "plant-sources.csv",
       "contentUrl": "plant-sources.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "194355 B",
-      "sha256": "8a2e5746b9f8818617bcc3efc54d1fb04e60f100d8952c458e5ef6b5d05eefd2"
+      "contentSize": "208716 B",
+      "sha256": "d4acd4a321834826ace89c8729eddf4965dbbcd48de7f3fb2e826e55e03005b3"
     },
     {
       "@type": "cr:FileObject",
@@ -120,8 +120,8 @@
       "name": "plants-evidence.jsonl",
       "contentUrl": "plants-evidence.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "22876728 B",
-      "sha256": "891c512e590046f50f24210246b23ff3cbfaee50d6be75491550ecd31a2cd818"
+      "contentSize": "22884733 B",
+      "sha256": "a916557f4b286e2d4fc66b279f87eea6b70dd535bfb8a7d17962c84acc8fd80d"
     },
     {
       "@type": "cr:FileObject",
@@ -129,8 +129,8 @@
       "name": "plant-sources.json",
       "contentUrl": "plant-sources.json",
       "encodingFormat": "application/json",
-      "contentSize": "392897 B",
-      "sha256": "c5ca085c90f48df34a644755c78f8cd98d5d83c191bd09ca91cca692a6c34f84"
+      "contentSize": "418991 B",
+      "sha256": "1194838e85aa8ad22b36319ce6fea1a2e1c998ccb816d158d9a8a6398ccbfd58"
     }
   ],
   "recordSet": [

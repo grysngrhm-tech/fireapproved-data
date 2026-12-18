@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this data, please cite it as below, and link the canonical page."
 title: FireApproved.com structured data
-version: "2026.12.15"
-date-released: "2026-12-15"
+version: "2.0.0"
+date-released: "2026-12-18"
 license: CC-BY-4.0
 type: dataset
 url: https://fireapproved.com
@@ -20,10 +20,12 @@ identifiers:
 abstract: >-
   Primary-sourced scientific and statutory datasets from FireApproved.com:
   plant flammability evidence with USFS FEIS fire ecology and maintenance
-  assertions, a national US WUI building-code and defensible-space ordinance
-  tracker, and complete frozen CAL FIRE OSFM Building Materials Listing
-  censuses. Every record links to its primary source; statuses are computed
-  from cited evidence by a published rule, never hand-assigned.
+  assertions, a typed US wildfire law registry (construction codes,
+  defensible space, wildfire insurance programs, and special-district
+  authorities), a national US WUI ordinance lifecycle tracker, and
+  complete frozen CAL FIRE OSFM Building Materials Listing censuses.
+  Every record links to its primary source; statuses are computed from
+  cited evidence by a published rule, never hand-assigned.
 keywords:
   - wildfire
   - defensible space
@@ -31,6 +33,7 @@ keywords:
   - plant flammability
   - building codes
   - wildland-urban interface
+  - wildfire insurance
   - fire-resistant plants
   - wui ordinances
   - open data

@@ -7,6 +7,37 @@ source of truth; each entry here says what changed in the mirror.
 Versions are dated snapshots (`YYYY.MM.DD`), matching `version` in
 `datapackage.json` and `dataset.jsonld`.
 
+## v2.0.0 (2026.12.18) — JSON v2 Contract & `us-wildfire-law` Statutory Dataset
+
+Major data contract release (`DATA_CONTRACT_VERSION = "2.0.0"`, `schemaVersion: 2`)
+introducing the typed national statutory dataset **`us-wildfire-law`** generated
+directly from primary-cited YAML collections alongside refreshed `plants-evidence`,
+tracker-only `us-wui-ordinances`, and `osfm-bml-censuses`:
+
+- **`us-wildfire-law` (NEW v2.0.0)** — Six typed RFC-4180 CSV + ISO-date JSONL
+  tables with an MLCommons Croissant 1.1 manifest covering all `51` states/DC and
+  `81` local jurisdictions:
+  - `construction-applications.{csv,jsonl}` (`62` building-code adoptions, including
+    typed G7 local remodel/reroof/sale amendment triggers);
+  - `defensible-space.{csv,jsonl}` (`38` decoupled defensible-space records with
+    zone conditions and `crossParcelDuty` rules);
+  - `insurance-programs.{csv,jsonl}` (`43` wildfire insurance credit frameworks,
+    FAIR Plans/residual markets, disclosures, and grants);
+  - `authorities.{csv,jsonl}` (`10` regional planning agency & fire-protection
+    district overlays, including bi-state TRPA and Columbia River Gorge NSA);
+  - `local-plant-law.{csv,jsonl}` (`341` place- and authority-grain local
+    planting-law assertions across `6` local jurisdictions + `TRPA`);
+  - `jurisdiction-reviews.{csv,jsonl}` (`159` explicit G6 `sourced-none`
+    review receipts backing the `51/51 × 6` state floor).
+- **`plants-evidence`** — Expanded to **`3,848` taxa**, **`30,242` evidence
+  rows**, and **`210` registered primary sources** (adding CT/NM state lists,
+  Malibu, San Diego, TRPA, and August 2026 LA County Fuel Modification Guidelines
+  v4 & Palms v3).
+- **`us-wui-ordinances`** — Strictly tracker-only (`125` ordinances across `25`
+  states and `74` local jurisdictions, with `recordId` links to `us-wildfire-law`).
+- **`osfm-bml-censuses`** — Retained as the pure `276`-listing / `16`-category
+  CAL FIRE OSFM BML census with refreshed Croissant 1.1 digests.
+
 ## 2026.12.15 — Core 3 Citation Pillars
 
 Refocused the public CC BY 4.0 mirrors around three high-authority,

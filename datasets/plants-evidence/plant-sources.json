@@ -577,7 +577,8 @@
       "sourceUrl": "https://bouldercolorado.gov/media/19734/download?inline",
       "retrievedOn": "2026-12-15",
       "sha256": "14675dde319b061cee9b563e83d5aafc6c6c293cd7d9355f51810ceea35c577e"
-    }
+    },
+    "notes": "Re-verified 2026-12-17 against https://bouldercolorado.gov/tree-and-plant-list and City of Boulder Ordinance No. 8695 (opened live). Adopted-list scope: Regulated WUI Areas IR1–IR3, Home Ignition Zone (HIZ) 5–30 ft, mandatory via landscape-plan permit review under B.R.C. 1981 § 9-9-12 & Ch. 10-8.5 § 603.2.5 (effective March 7, 2026). Ordinance No. 8695 § 603.2.6 explicitly prohibits planting any species of Juniper (Juniperus spp.), which is encoded as a place-grain prohibited assertion. Explicit hold: the 40-taxon \"Do Not Plant\" workbook sheet combines invasiveness, wind-failure, and fire-risk entries under B.R.C. § 9-9-12 / Ordinance No. 8721; those 40 rows are held from place-grain prohibited encoding pending opening the signed text of Ordinance No. 8721 and the governing Landscape Manual. Row 118 (\"Veronica 'Reavis'\", Crystal River veronica) is held from veronica-nz (Veronica 'Wiri Mist', a New Zealand shrubby Hebe cultivar)."
   },
   "brot-2-database": {
     "name": "BROT 2.0 — A Functional Trait Database for Mediterranean Basin Plants (Tavşanoğlu & Pausas 2018)",
@@ -857,6 +858,64 @@
       }
     ],
     "notes": "The official current rules portal identifies immutable ruleVersionId 10787, including the amendment effective 2023-05-15 and later management provisions. The snapshot is text-extractable and is parsed only within asserted section boundaries with exact expected counts. The source states no reusable upstream license; derived FireApproved rows remain CC BY 4.0."
+  },
+  "connecticut-cgs-22a-381d-2025": {
+    "name": "Connecticut General Statutes § 22a-381d Prohibited Invasive Plants",
+    "shortName": "Connecticut CGS § 22a-381d prohibited invasive plants",
+    "publisher": "Connecticut General Assembly",
+    "url": "https://www.cga.ct.gov/current/pub/chap_446i.htm#sec_22a-381d",
+    "region": "Connecticut",
+    "evidenceKind": "regulatory-list",
+    "lineage": "connecticut-cgs-22a-381d",
+    "editions": [
+      {
+        "edition": "P.A. 25-126 (approved July 8, 2025; effective from passage)",
+        "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00126-R00HB-05013-PA.PDF",
+        "date": "2025-07-08"
+      },
+      {
+        "edition": "Connecticut Invasive Plant List (October 2025)",
+        "url": "https://cipwg.media.uconn.edu/wp-content/uploads/sites/244/2025/09/CT-Invasive-Plant-List-2025_Scientific-Name-3-pager.pdf",
+        "date": "2025-10"
+      }
+    ],
+    "scaleNotes": "CGS § 22a-381d (as amended through Public Act No. 25-126, approved July 8, 2025) prohibits any person from importing, moving, selling, purchasing, transplanting, cultivating, or distributing listed invasive plants or any reproductive portion (including seeds, flowers, roots, and tubers), notwithstanding any municipal ordinance. Subsection (a) lists 62 prohibited species in immediate effect; (b)(1) lists 19 species prohibited on or after October 1, 2005 (with a human-consumption exception for watercress without its reproductive structure); (b)(2) lists 6 species prohibited on or after October 1, 2024 (P.A. 24-11); (b)(3) prohibits Pyrus calleryana on or after October 1, 2027; (b)(4) lists 8 species prohibited on or after October 1, 2028 (P.A. 25-126, including Rhamnus cathartica which also appears in (a)(13)); and (b)(5) prohibits Acer platanoides on or after October 1, 2030 (P.A. 25-126). Subsection (d) exempts moving for eradication, research, or educational purposes and cultivating for research purposes. Subsection (e) preempts municipal ordinances regarding retail sale or purchase, and subsection (f) sets fines up to $100 per plant. Non-prohibited advisory entries on the Connecticut Invasive Plants Council list are excluded.",
+    "acquisition": {
+      "upstreamLicense": "License-not-stated",
+      "derivedOutputLicense": "CC-BY-4.0",
+      "sourceVersion": "CGS-22a-381d-as-amended-by-PA-25-126-approved-2025-07-08-reviewed-2026-12-18",
+      "sourceUrl": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00126-R00HB-05013-PA.PDF",
+      "retrievedOn": "2026-12-18",
+      "sha256": "806f02768287e02d9dcc4661c1f6b40523d6173bd1b524a90b3775d3d0add548"
+    },
+    "regulatoryPublication": {
+      "designationCount": 96,
+      "publishedItemCount": 36,
+      "holdCounts": {
+        "total": 60,
+        "unmatched": 59,
+        "ambiguous": 0,
+        "complex": 1
+      }
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "designationDomain": "whole-plant",
+        "geography": {
+          "grain": "state",
+          "stateCodes": [
+            "CT"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "All 96 unique statutory taxa enumerated in CGS § 22a-381d(a) and (b)(1)-(5) as amended by Public Act No. 25-126 (approved July 8, 2025) are reviewed. Thirty-six exact scientific-name and species-rank matches in the corpus publish (including seven future-dated statutory prohibitions carrying their exact 2027, 2028, or 2030 effectiveOn dates). Fifty-nine unmatched or spelling-variant names and one hybrid spelling (Lonicera xbella) remain held without synonym or subordinate-taxon projection.",
+        "asOf": "2026-12-18",
+        "sourceVersion": "CGS-22a-381d-as-amended-by-PA-25-126-approved-2025-07-08-reviewed-2026-12-18"
+      }
+    ],
+    "notes": "CGS § 22a-381d was amended by P.A. 24-11 (2024) and repealed and substituted in full by P.A. 25-126 (approved July 8, 2025, effective from passage), verified live against both the Connecticut General Assembly codified chapter and the enacted Public Act 25-126 PDF plus the October 2025 Connecticut Invasive Plants Council list. Non-prohibited advisory species marked N/A on the council list are never emitted as regulatory prohibitions. Legal status, ecological invasion, seed regulation, and fire performance remain separate dimensions."
   },
   "corbett-safer-gardens-2021": {
     "name": "Safer Gardens: Plant Flammability & Planning for Fire",
@@ -2649,7 +2708,7 @@
     "name": "Los Angeles County Fire Department — Fuel Modification Plant Selection Guidelines",
     "shortName": "LA County Fire Fuel Mod Plant Guidelines",
     "publisher": "Los Angeles County Fire Department, Forestry Division",
-    "url": "https://fire.lacounty.gov/wp-content/uploads/2020/05/Plant-Selection-Guidelines.pdf",
+    "url": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Plant_Selection_Guidelines_v4_07.31.26_av.pdf",
     "region": "Los Angeles County, California",
     "tier": 2,
     "evidenceKind": "regulatory",
@@ -2657,20 +2716,69 @@
     "editions": [
       {
         "edition": "2020",
-        "date": "2020-05",
+        "date": "2020-05-19",
         "url": "https://fire.lacounty.gov/wp-content/uploads/2020/05/Plant-Selection-Guidelines.pdf"
+      },
+      {
+        "edition": "v4 (Rev. 7/31/2026)",
+        "date": "2026-07-31",
+        "url": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Plant_Selection_Guidelines_v4_07.31.26_av.pdf"
       }
     ],
     "scaleNotes": "Statutory Fuel Modification Plan plant selection list: Undesirable Plants/Target Species prohibited in approved fuel modification plans (avoid), plus Acceptable Plant Selections organized by Fuel Modification Zone A (0-30 ft), Zone B (30-100 ft), and Zone C (100-200 ft) (recommend).",
     "acquisition": {
       "upstreamLicense": "California public agency document (no reuse license stated)",
       "derivedOutputLicense": "CC BY 4.0",
-      "sourceVersion": "LACoFD-Plant-Selection-Guidelines-2020-05",
-      "sourceUrl": "https://fire.lacounty.gov/wp-content/uploads/2020/05/Plant-Selection-Guidelines.pdf",
-      "retrievedOn": "2026-12-15",
-      "sha256": "a362f96a05a723cca9e6c56fca98b61b19079a347cd782c44a5ea990141abd0e"
+      "sourceVersion": "LACoFD-Plant-Selection-Guidelines-v4-2026-07-31",
+      "sourceUrl": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Plant_Selection_Guidelines_v4_07.31.26_av.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "a3601f79a1a761bb8628ce8ba2fc850e3c2e43f2caf293eb54d958c98d7486b6"
     },
-    "notes": "Archived 2026-12-15 from fire.lacounty.gov. Includes both statutory undesirable target species and zone-specific acceptable plant tables."
+    "notes": "Re-verified live 2026-12-18 from fire.lacounty.gov/forestry-fuel-modification/. August 2026 edition v4 (Rev. 7/31/2026, 13 pp.) adds a 5' Ember Resistant Zone (Zone 0), renumbers Zones A/B/C to Zones 1/2/3, completely removes the May 2020 Undesirable Plants/Target Species table (formerly p. 4), and adds an explicit Page 5 disclaimer box stating the Sample Fuel Modification Plant List is \"not a 'pre-approved' list\" and is only a \"representative sample\" subject to density and arrangement rules. On the same revision date (Rev. 7/31/2026), LACoFD removed 7 palm rows (plus Bamboos) from the Sample Plant List and published the companion \"Palms and Wildfire\" v3 PDF (registered separately as la-county-palms-and-wildfire-v3) governing High Hazard Palm Species under Title 32 § 4906.2. The May 2020 edition (SHA-256 a362f96a05a723cca9e6c56fca98b61b19079a347cd782c44a5ea990141abd0e) is retained in editions[] for historical provenance of earlier citations; scaleNotes is preserved verbatim to avoid essay pack-hash drift on hashed plant records."
+  },
+  "la-county-palms-and-wildfire-v3": {
+    "name": "Los Angeles County Fire Department — Palms and Wildfire (v3, Rev. 7/31/2026)",
+    "shortName": "LA County Fire Palms and Wildfire v3",
+    "publisher": "Los Angeles County Fire Department — Forestry Division",
+    "url": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Palms-and-Wildfire-v3_05.21.26_kw.pdf",
+    "region": "Los Angeles County, California",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "la-county-fuel-mod",
+    "editions": [
+      {
+        "edition": "v3 (Rev. 7/31/2026)",
+        "date": "2026-07-31",
+        "url": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Palms-and-Wildfire-v3_05.21.26_kw.pdf"
+      }
+    ],
+    "scaleNotes": "Companion Fuel Modification Plan guidance published by Los Angeles County Fire Department Forestry Division alongside Plant Selection Guidelines v4 (Rev. 7/31/2026) under LA County Fire Code Title 32 § 4906.2. Prohibits named High Hazard Palm Species in Zone 1 (0–30 ft from structures), requires removal of existing High Hazard palms in Zone 1 (recommends removal in Zone 2), permits proposed High Hazard palms only at >=50 ft in Zones 2–3 with mandatory annual dead-frond pruning and trunk skinning, directs \"avoid entirely\" for Phoenix canariensis, Phoenix dactylifera, Phoenix reclinata, and Washingtonia robusta, and requires a 30 ft minimum structure setback for all other palm species with mature height >=10 ft.",
+    "acquisition": {
+      "upstreamLicense": "California public agency document (no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "LACoFD-Palms-and-Wildfire-v3-2026-07-31",
+      "sourceUrl": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Palms-and-Wildfire-v3_05.21.26_kw.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "031a41d1717ea5642aa9b48cef0d849ee9f3a14ca7259724050bb240ca7a63e0"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "place",
+          "placeIds": [
+            "us-ca-los-angeles"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "Los Angeles County Fire Department Forestry Division Fuel Modification Plan and Brush Clearance palm rules (Title 32 § 4906.2; Palms and Wildfire v3, Rev. 7/31/2026). Publishes all 6 exact-species High Hazard Palm corpus matches (Chamaerops humilis, Phoenix canariensis, Phoenix reclinata, Trachycarpus fortunei, Washingtonia filifera, Washingtonia robusta) as prohibited in Zone 1 (0–30 ft) with >=50 ft Zones 2–3 setback and annual dead-frond pruning/trunk skinning requirements. Explicit holds: Caryota species and Phoenix dactylifera are absent from the plant corpus; Brahea/Erythea species is printed at genus rank with no genus-rank brahea.yaml record in corpus and is held from exact-taxon statusAssertions[].",
+        "sourceUrl": "https://fire.lacounty.gov/wp-content/uploads/2026/08/Palms-and-Wildfire-v3_05.21.26_kw.pdf",
+        "asOf": "2026-12-18",
+        "sourceVersion": "LACoFD-Palms-and-Wildfire-v3-2026-07-31"
+      }
+    ],
+    "notes": "Verified live HTTP 200 on 2026-12-18 from fire.lacounty.gov/forestry-fuel-modification/. Filename carries internal draft date 05.21.26 (Palms-and-Wildfire-v3_05.21.26_kw.pdf), while the document footer prints \"Rev. 7/31/2026\" and the PDF was uploaded to 2026/08/ directly beneath Plant Selection Guidelines v4 (Rev. 7/31/2026). Tier 2 regulatory-list source: never votes in derived flammabilityClass/recommendation."
   },
   "lbjwc-wildflower": {
     "name": "Lady Bird Johnson Wildflower Center — Native Plant Database Profiles",
@@ -3005,6 +3113,50 @@
     ],
     "scaleNotes": "The Plants for Fire Protection section gives a single conditioned recommendation set, organized as ground covers, shrubs, and trees. It describes these as examples for irrigated hillsides and repeatedly conditions performance on pruning, watering, and removing litter.",
     "notes": "This 1968 AXT-254 edition replaces the physical-only 1962 AXT-64 Landscape to Prevent Fire. HathiTrust permits page-at-a-time viewing but instructed against saving or redistributing the scan; the repository therefore stores retrieval metadata rather than scan bytes. Four headings remain held because they identify a cultivar/form, a broad iceplant group, or an OCR spelling that does not exact-match GBIF."
+  },
+  "malibu-ord-461-prohibited-plants": {
+    "name": "City of Malibu — Fire-Resistant Landscaping Ordinance (Ord. No. 461 / MMC § 17.53.090(C))",
+    "shortName": "Malibu Ord. No. 461 Prohibited Plants",
+    "publisher": "City of Malibu Community Development Department",
+    "url": "https://www.malibucity.org/1035/Fire-Resistant-Landscaping",
+    "region": "Malibu, California",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "malibu-ca-ord-461",
+    "editions": [
+      {
+        "edition": "Ordinance No. 461 (adopted 2020-04-13; CCC certified 2020-08-12)",
+        "date": "2020-08-12",
+        "url": "https://www.malibucity.org/DocumentCenter/View/27121/Ordinance-No-361_Fire-Resistant-Landscpaing"
+      }
+    ],
+    "scaleNotes": "Binding municipal fire-resistant landscaping ordinance (Malibu Ordinance No. 461, codified at MMC Ch. 17.53). Prohibits planting Eucalyptus (Eucalyptus gum tree), Pine (Pinus species), Cypress (Cupressus species), Cedar (Cedrus species), and Tree of Heaven (Ailanthus altissima) within 50 feet of structures (measured from projected mature dripline to outermost structure projection including eaves and overhangs), with a narrow monarch butterfly habitat operational exception for Eucalyptus between 5 and 50 feet (§ 17.53.090(C)(1)(e)), and prohibits palm trees citywide (§ 17.53.090(C)(1)(a)).",
+    "acquisition": {
+      "upstreamLicense": "California municipal ordinance (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "Malibu-Ord-461-MMC-17.53-2020-08-12",
+      "sourceUrl": "https://www.malibucity.org/DocumentCenter/View/27121/Ordinance-No-361_Fire-Resistant-Landscpaing",
+      "retrievedOn": "2026-12-18",
+      "sha256": "f63d6db53117b9cc8b05eaffafeff9df7951b80a6ef0353a294dfbf6d0e473e7"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "place",
+          "placeIds": [
+            "us-ca-malibu"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "Citywide Malibu Municipal Code § 17.53.090(C)(1) planting prohibitions (adopted April 13, 2020; California Coastal Commission certified August 12, 2020). Applies to new and altered landscaping projects requiring administrative plan review or discretionary permit (§ 17.53.030(A)) and explicitly applies to post-disaster single-family rebuilds (§ 17.53.030(B)(1)). Publishes all 5 explicitly named genera/species (Eucalyptus, Pinus, Cupressus, Cedrus, Ailanthus altissima) at exact taxonomic rank; holds the family-level citywide palm prohibition (\"Palm trees are prohibited\", § 17.53.090(C)(1)(a)) from unenumerated genus/species projection.",
+        "sourceUrl": "https://www.malibucity.org/DocumentCenter/View/27121/Ordinance-No-361_Fire-Resistant-Landscpaing",
+        "asOf": "2026-12-18",
+        "sourceVersion": "Malibu-Ord-461-MMC-17.53-2020-08-12"
+      }
+    ],
+    "notes": "Verified live 2026-12-18 from malibucity.org (Ordinance No. 461 PDF, filename 461.PDF, note the City's own DocumentCenter URL slug contains \"Ordinance-No-361_Fire-Resistant-Landscpaing\" while serving signed Ordinance No. 461 verbatim). Legal-list regulatory source only — stored solely in statusAssertions[] without altering fire-performance evidence[]. Explicit hold: MMC § 17.53.090(C)(1)(a) states \"Palm trees are prohibited\" citywide without enumerating specific palm genera or species (family Arecaceae), so individual corpus palm genera/species are held from unenumerated projection. Eucalyptus carries an explicit operational-exception under § 17.53.090(C)(1)(e) allowing planting between 5 and 50 feet if a qualified expert approved by the Community Development Director identifies the tree(s) as monarch butterfly habitat."
   },
   "manca-vaersa-valencia-2014": {
     "name": "Manca, López, EPRIF Valencia & Grupo Vaersa (2014) — Guía Metodológica de Autoprotección de la Interfaz Urbano-Forestal",
@@ -3497,7 +3649,7 @@
         "accessedOn": "2026-12-14"
       }
     ],
-    "notes": "Direct USDA Plant Hardiness Zone half-zone extraction from published NC State Extension Gardener Plant Toolbox species profiles (December 2026 Arc 4 enrichment pass) for plants lacking typed hardiness assertions in the 2026-08 baseline capture. Supplies typed hardinessAssertions only; never supplies flammability evidence or overrides legacy baseline snapshots.",
+    "notes": "Direct USDA Plant Hardiness Zone half-zone extraction from published NC State Extension Gardener Plant Toolbox species profiles (December 2026 enrichment pass) for plants lacking typed hardiness assertions in the 2026-08 baseline capture. Supplies typed hardinessAssertions only; never supplies flammability evidence or overrides legacy baseline snapshots.",
     "acquisition": {
       "upstreamLicense": "NC State Extension (plants.ces.ncsu.edu) publication (no reuse license stated)",
       "derivedOutputLicense": "CC BY 4.0",
@@ -3571,6 +3723,59 @@
       }
     ],
     "notes": "R152-17 last amended NAC 555.010 effective August 30, 2018. The current NAC chapter page was revised April 13, 2026 and separately carries the chapter-level marker \"NAC-555 Revised Date: 8-24\"; August 2024 is not represented as the section amendment date. Current NRS Chapter 555 is through the 2025 statutes and was revised April 15, 2026. Notice, county abatement, cost objection/hearing, lien, and federal-law limits remain operational qualifications rather than new plant-list activities. Whole-plant law, seed regulation, ecological invasion, and fire performance remain separate dimensions."
+  },
+  "new-mexico-nmda-noxious-weeds-2020": {
+    "name": "New Mexico Noxious Weed List (NMDA, NMSA 1978, §§ 76-7D-1 to 76-7D-6)",
+    "shortName": "New Mexico Noxious Weed List (NMDA)",
+    "publisher": "New Mexico Department of Agriculture",
+    "url": "https://nmdeptag.nmsu.edu/apr/noxious-weeds.html",
+    "region": "New Mexico",
+    "evidenceKind": "regulatory-list",
+    "lineage": "new-mexico-nmda-noxious-weeds",
+    "editions": [
+      {
+        "edition": "Updated June 2020 (Director/Secretary Memo dated July 2, 2020)",
+        "url": "https://nmdeptag.nmsu.edu/media/pdf/noxious-weed-memo-and-list-june-2020.pdf",
+        "date": "2020-07-02"
+      }
+    ],
+    "scaleNotes": "Issued by the Director/Secretary of the New Mexico Department of Agriculture under the Noxious Weed Management Act of 1998 (NMSA 1978, §§ 76-7D-1 to 76-7D-6), which directs NMDA to select weed species targeted as noxious weeds for control or eradication. The official June 2020 list designates 41 noxious weed taxa across three classes: 18 Class A species (not present or limited distribution; prevention and eradication are highest priority), 10 Class B species (limited to portions of the state; contain severe infestations and stop spread), and 13 Class C species (widespread in the state; management decisions determined locally based on feasibility of control). Six Watch List species are explicitly excluded from regulatory assertions because NMDA states more data is needed to determine whether those species should be listed.",
+    "acquisition": {
+      "upstreamLicense": "License-not-stated",
+      "derivedOutputLicense": "CC-BY-4.0",
+      "sourceVersion": "NMDA-Noxious-Weed-List-Updated-June-2020-Memo-2020-07-02-reviewed-2026-12-18",
+      "sourceUrl": "https://nmdeptag.nmsu.edu/media/pdf/noxious-weed-memo-and-list-june-2020.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "3f9d2121bfa9c73c07020940ff3756998d23f5f1bf8b9f8d78a9e4b6d0196576"
+    },
+    "regulatoryPublication": {
+      "designationCount": 41,
+      "publishedItemCount": 9,
+      "holdCounts": {
+        "total": 32,
+        "unmatched": 32,
+        "ambiguous": 0,
+        "complex": 0
+      }
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "designationDomain": "whole-plant",
+        "geography": {
+          "grain": "state",
+          "stateCodes": [
+            "NM"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "All 41 formal noxious weed designations across Class A (18), Class B (10), and Class C (13) on the official June 2020 NMDA New Mexico Noxious Weed List are reviewed. Nine unique exact same-rank matches in the corpus publish (eight species and the genus-level Tamarix spp. designation on the exact Tamarix genus record without projecting onto subordinate species pages). Thirty-two unmatched taxa remain held, and the six Watch List species are excluded as not yet formally listed.",
+        "asOf": "2026-12-18",
+        "sourceVersion": "NMDA-Noxious-Weed-List-Updated-June-2020-Memo-2020-07-02-reviewed-2026-12-18"
+      }
+    ],
+    "notes": "Verified live against NMDA's Noxious Weeds portal and the linked official Director/Secretary memorandum (dated July 2, 2020) and attached New Mexico Noxious Weed List (Updated June 2020). The list designates noxious weeds for control or eradication under NMSA 1978, § 76-7D-4(A)(1) and does not itself state a standalone retail sale ban (seed commerce is governed separately under 21.18.4 NMAC). Legal status, ecological invasion, seed regulation, and fire performance remain separate dimensions."
   },
   "new-york-6-nycrr-part-575-2015": {
     "name": "New York 6 NYCRR Part 575 Prohibited and Regulated Invasive Species",
@@ -4532,6 +4737,50 @@
     },
     "notes": "Archived 2026-12-15 from firesafesdcounty.org. Includes climate zone tags (C/I/M/D) and notes on LA County Fire approved native selections."
   },
+  "san-diego-landscape-standards-prohibited": {
+    "name": "City of San Diego — Land Development Manual: Landscape Standards Table 1 Prohibited Species (SDMC § 142.0403(b))",
+    "shortName": "San Diego Landscape Standards Prohibited Species",
+    "publisher": "City of San Diego Development Services Department",
+    "url": "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf",
+    "region": "San Diego, California",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "san-diego-city-landscape-standards",
+    "editions": [
+      {
+        "edition": "Adopted R-289460 (1997-11-18); amended O-20634 (2016-04-05)",
+        "date": "2016-04-05",
+        "url": "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf"
+      }
+    ],
+    "scaleNotes": "Binding municipal prohibited species table incorporated by San Diego Municipal Code § 142.0403(b)(1)–(2) and City of San Diego Land Development Manual: Landscape Standards §§ 1.3-1.03 & 4.1-1.03 (Table 1 — Prohibited Species, 9 named taxa). Planting is not permitted in any required landscape area or transitional landscape, and existing plants must be eradicated where capable of invading adjacent native plant areas.",
+    "acquisition": {
+      "upstreamLicense": "California municipal regulation (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "San-Diego-Landscape-Standards-O-20634-2016-04-05",
+      "sourceUrl": "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "8997f2a8a7d9d7204a0cb3353377375be46430a136a5abd10200a8e8e9326b50"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "place",
+          "placeIds": [
+            "us-ca-san-diego-city"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "City of San Diego Municipal Code § 142.0403(b)(1)–(2) (Land Development Code Ch. 14 Art. 2 Div. 4) incorporating Land Development Manual: Landscape Standards § 1.3-1.03 Table 1 (Prohibited Species) and § 4.1-1.03 (transitional landscapes). Publishes all 9 verbatim Table 1 taxa (8 species + Tamarix spp. at genus rank) at exact taxonomic rank.",
+        "sourceUrl": "https://www.sandiego.gov/sites/default/files/dsdldc_landscapestandards_2016-04-05.pdf",
+        "asOf": "2026-12-18",
+        "sourceVersion": "San-Diego-Landscape-Standards-O-20634-2016-04-05"
+      }
+    ],
+    "notes": "Verified live 2026-12-18 against both SDMC Ch. 14 Art. 2 Div. 4 (7-2026 codification, docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf) and the active City of San Diego Land Development Manual: Landscape Standards (adopted by City Council Resolution R-289460, last amended by Ordinance O-20634 effective April 5, 2016; linked live from sandiego.gov/planning/programs/landdevcode/landdevmanual). Legal-list regulatory source only — stored solely in statusAssertions[] without altering fire-performance evidence[]. Honest gap: Appendix B (Brush Management Implementation Guidelines) in the active April 2016 Landscape Standards PDF remains blank (\"(TO BE ADDED AT A FUTURE DATE.)\"), and SDMC § 512.0604 (2026 San Diego WUI Code, O-22042 N.S.) mandates removing \"non-fire-smart\" and \"invasive species\" without enumerating a statutory fire-plant species table, so only the 9 legally binding Table 1 Prohibited Species are encoded."
+  },
   "santa-barbara-hfh-plant-list": {
     "name": "City of Santa Barbara — High Fire Hazard Area Landscape Requirements & Prohibited Plant List",
     "shortName": "Santa Barbara High Fire Hazard Plant List",
@@ -4557,7 +4806,7 @@
       "retrievedOn": "2026-12-15",
       "sha256": "1836dbc6639ec98a6d75e5f703c0e65792a07e174366d28372c5c4e3715d71b2"
     },
-    "notes": "Archived 2026-12-15 from santabarbaraca.gov. Implements Chapter 49 California Fire Code High Fire Hazard Area landscape standards."
+    "notes": "Archived 2026-12-15 and re-verified 2026-12-17 from santabarbaraca.gov (HFH Plant List.pdf, Revised 1/1/20). Implements Chapter 49 California Fire Code / SBMC Ch. 8.04 (Ord. No. 6094) High Fire Hazard Area landscape standards. Table 3 Note 1 provides a project-level Fire Code Official approval path (permit-required); only Acacia (shrubs/groundcovers) and Rosmarinus (Salvia rosmarinus) carry explicit dwarf/prostrate operational exceptions in Table 3. Explicit holds: (1) \"Palm species (numerous)\" is a family-level common-name group (Arecaceae) with no enumerated genera or species in Table 3, so individual corpus palms (Washingtonia, Phoenix, Syagrus, Trachycarpus, Brahea, Butia, Chamaerops, Archontophoenix, Roystonea, Sabal) are held from unenumerated projection; (2) \"Salvia species (numerous)\" is held from whole-genus subordinate projection so non-named fire-resistant salvias (e.g., Salvia sonomensis) are not auto-flagged; (3) Leptospermum petersonii is absent from the plant corpus and held."
   },
   "scarff-2021-australia-hydraulic-flam": {
     "name": "Scarff et al. (2021) — Hydraulic Traits, Moisture Retention & Ignition Time Across 62 Australian Species",
@@ -5080,6 +5329,57 @@
       }
     ],
     "notes": "The page was published 2020-07-09 and modified 2024-01-16. Its 64 safely taxon-resolvable occurrences collapse to 56 exact accepted-GBIF owners; the page repeats Sabal minor and Salvia rosmarinus within its Zone 1 list, then repeats five species and the Ilex genus in its all-zone warning. The broader phrases \"any type of palm\", \"ornamental grasses\", and \"sedges\" were held rather than inferred to a taxon. Source spelling damage and obsolete combinations remain in parser claims and are corrected only in explicit GBIF queries. Jo Anne Hargraves is credited with compiling the Zone 1 list, but the page does not identify its taxon-level lineage or method; linked firewise publications appear under Additional Resources rather than as list citations. Official HTML SHA-256: c61d8083ba57e91b6cb8463066a44a6bc58f11e6c88e51e83dce6ba0bbb7c960. The live page remained 95,482 bytes on 2026-08-26 but its dynamic rendering changed the file hash, so no new immutable acquisition claim is made."
+  },
+  "trpa-code-and-bmp-plants": {
+    "name": "Tahoe Regional Planning Agency — Code of Ordinances (§§ 36.7.1, 36.7.3, 61.4.3) & BMP Handbook Ch. 5 Plant Lists",
+    "shortName": "TRPA Code & BMP Ch. 5 Plant Lists",
+    "publisher": "Tahoe Regional Planning Agency (TRPA)",
+    "url": "https://www.trpa.gov/wp-content/uploads/TRPA-Code-of-Ordinances.pdf",
+    "region": "Lake Tahoe Basin (California & Nevada — TRPA boundary only)",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "trpa-lake-tahoe-basin-plants",
+    "editions": [
+      {
+        "edition": "TRPA Code of Ordinances (Adopted 2012-12-12; Amended 2026-06-24)",
+        "date": "2026-06-24",
+        "url": "https://www.trpa.gov/wp-content/uploads/TRPA-Code-of-Ordinances.pdf"
+      },
+      {
+        "edition": "TRPA Handbook of Best Management Practices — Chapter 5 (December 2024)",
+        "date": "2024-12",
+        "url": "https://tahoebmp.org/Documents/BMPHandbook/Ch5_SoilandVegetationManagement.pdf"
+      },
+      {
+        "edition": "TRPA BMP Handbook Table 5-2 Site Type Recommended Species List (May 2014 standalone)",
+        "date": "2014-05",
+        "url": "https://tahoebmp.org/Documents/BMPHandbook/Ch5_6_SitTypSpeLst.pdf"
+      },
+      {
+        "edition": "TRPA BMP Handbook Table 5-4 Approved Plant Species Attributes Table (May 2014 standalone)",
+        "date": "2014-05",
+        "url": "https://tahoebmp.org/Documents/BMPHandbook/Ch5_8_TRPAattable.pdf"
+      }
+    ],
+    "scaleNotes": "Binding regional land-use and revegetation ordinance governing parcels inside the Lake Tahoe Basin (TRPA boundary only — spanning portions of Placer and El Dorado counties in California and Douglas and Washoe counties in Nevada). TRPA Code § 36.7.1 & § 61.4.3 mandate species on the TRPA Recommended Native and Adapted Plant List (BMP Handbook Ch. 5 Table 5-2 & Table 5-4) for lawns, landscaping, and revegetation, while § 36.7.3 bars invasive plant species identified in the BMP Handbook (\"shall never be used\"). Table 5-4 approval is an ecological and water-quality compliance list — NOT a fire-resistance rating (20 of the 77 matched corpus species carry Fire Hazard = High in Table 5-4 per UNCE Bulletin 06-01, and BMP Ch. 5 § 5.3.2.5 prohibits woody vegetation within 5 feet of any structure).",
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "authority",
+          "authorityIds": [
+            "trpa"
+          ]
+        },
+        "completeness": "partial",
+        "reviewStatus": "reviewed",
+        "scope": "Authority-bounded Lake Tahoe Basin plant status under TRPA Code §§ 36.7.1, 36.7.3, and 61.4.3 and BMP Handbook Ch. 5 (December 2024). Publishes 3 exact corpus matches from the 28-taxon invasive weed table in Ch. 5 Revegetation Plan Example (f) Weed Control (pp. 5-32–5-33) as prohibited inside the TRPA boundary, and 77 unique corpus species (from 80 matched rows of 134 total rows in Table 5-4 TRPA Approved Plant Species Attributes Table, pp. 5-53–5-57) as adopted-planting-list status. Applies strictly inside the TRPA Lake Tahoe Basin boundary — never countywide across Placer, El Dorado, Douglas, or Washoe counties.",
+        "sourceUrl": "https://tahoebmp.org/Documents/BMPHandbook/Ch5_SoilandVegetationManagement.pdf",
+        "asOf": "2026-12-18",
+        "sourceVersion": "TRPA-Code-2026-06-24-BMP-Ch5-2024-12"
+      }
+    ],
+    "notes": "Verified live HTTP 200 on 2026-12-18 for TRPA Code of Ordinances (amended June 24, 2026), BMP Handbook Ch. 5 (December 2024), Table 5-2, and Table 5-4 standalone PDFs. Stored strictly in statusAssertions[] with geography.grain: authority (authorityIds: [trpa]) — never modifies fire-performance evidence[]. Because the 29-row (28 distinct taxa) invasive weed table appears inside BMP Handbook Ch. 5 Revegetation Plan Example (f) Weed Control (pp. 5-32–5-33), both TRPA Code § 36.7.3 and Ch. 5 pp. 5-32–5-33 are cited together alongside CA/NV state noxious weed laws and Lake Tahoe Basin Weed Coordinating Group guidance."
   },
   "ua-az1289": {
     "name": "FIREWISE Plant Materials for 3,000 ft. and Higher Elevations (AZ1289)",

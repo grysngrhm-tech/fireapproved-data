@@ -2,8 +2,8 @@
 
 The FireApproved plant flammability citation corpus as machine-readable
 evidence records: **3,848 taxa**
-carrying **30,240 cited
-flammability evidence rows** from **204 registered
+carrying **30,242 cited
+flammability evidence rows** from **210 registered
 primary sources**, paired with **1,081
 USFS FEIS fire-ecology assertions** across **430 species**
 and **1,302
@@ -19,14 +19,14 @@ registry, so you can recompute or re-weigh it yourself.**
   JSON twin where the `.json` replaces the page's trailing slash, so
   `/plants/{id}/` is served as JSON at `/plants/{id}.json`.
 - **Methodology:** https://fireapproved.com/methodology/
-- **Records (`v2026.12.15`):** 3,848 taxa,
-  30,240 flammability evidence rows,
-  204 registered sources,
+- **Records (`v2.0.0` / `v2026.12.18`):** 3,848 taxa,
+  30,242 flammability evidence rows,
+  210 registered sources,
   1,081 FEIS fire-ecology assertions,
   1,302 maintenance assertions.
-- **Coverage:** source documents dated 1968 through 2026-12-15
-  (23,404 of 30,240 rows carry a document date).
-  204 sources across the United States, Europe, the
+- **Coverage:** source documents dated 1968 through 2026-12-18
+  (23,414 of 30,242 rows carry a document date).
+  210 sources across the United States, Europe, the
   Mediterranean, Australia, New Zealand, South America, and other named regions.
   Not a global flora census.
 - **Published copies (evergreen Concept DOI):**
@@ -38,8 +38,8 @@ registry, so you can recompute or re-weigh it yourself.**
 
 | File | What it is |
 |---|---|
-| `plants-evidence.csv` | **Start here.** One row per flammability evidence row (30,240), flattened and ready to load. Carries the plant's `canonicalUrl` and `sourcePage` on every row. |
-| `plant-sources.csv` | The primary source registry, one row per source (204). Join key is `slug`. |
+| `plants-evidence.csv` | **Start here.** One row per flammability evidence row (30,242), flattened and ready to load. Carries the plant's `canonicalUrl` and `sourcePage` on every row. |
+| `plant-sources.csv` | The primary source registry, one row per source (210). Join key is `slug`. |
 | `plants-feis.csv` | Grounded USFS Fire Effects Information System (FEIS) species fire-ecology assertions (1,081 rows across 430 species). |
 | `plants-maintenance.csv` | Source-attributed flammability maintenance assertions — pruning, irrigation, debris removal, spacing (1,302 rows across 1,058 plants). |
 | `plants-evidence.jsonl` | Structured per-plant records strictly scoped to botanical taxonomy, flammability evidence & traits, USFS FEIS fire ecology, and maintenance assertions. |
@@ -105,7 +105,7 @@ remain exclusively on [fireapproved.com](https://fireapproved.com/plants/).
 | `slug` | Join key |
 | `name`, `publisher`, `url` | The document, who published it, where it is |
 | `region` | Geographic scope the source speaks to |
-| `tier` | Evidence tier. Tier 1 sources classify; others corroborate. Unset where the source states no method or is a reference-only source (30 of 204) |
+| `tier` | Evidence tier. Tier 1 sources classify; others corroborate. Unset where the source states no method or is a reference-only source (32 of 210) |
 | `evidenceKind` | `lab-tested`, `field-trial`, `post-fire-survey`, `expert-curated`, and similar |
 | `lineage` | The root this source's findings trace to. Sources sharing a lineage are **not** independent |
 | `editions` | Editions and dates, flattened; intact as an array in `plant-sources.json` |
@@ -122,7 +122,7 @@ remain exclusively on [fireapproved.com](https://fireapproved.com/plants/).
   the rows here by a published rule.
 
 **Citation:** FireApproved.com (2026). *Plant flammability evidence directory*
-(Version 2026.12.15) [Data set]. https://doi.org/10.5281/zenodo.22099745 — CC BY 4.0.
+(Version 2.0.0 / 2026.12.18) [Data set]. https://doi.org/10.5281/zenodo.22099745 — CC BY 4.0.
 
 - **License:** CC BY 4.0 — see the repository [LICENSE](../../LICENSE.md).
 
