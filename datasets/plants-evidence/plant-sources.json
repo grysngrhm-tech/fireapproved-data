@@ -299,6 +299,32 @@
     ],
     "notes": "Regulatory evidence, not a flammability measurement — an adopted ordinance that corroborates avoid verdicts. Assigned to the pnw590 tree conservatively: an Oregon ordinance in the PNW-guidance sphere has not been demonstrated independent of that lineage, and independence must be shown, never assumed and matters directly to the Oregon audience. Mostly genus-level rows (all pines, all junipers, all cedars), which attach to genus records and leave species-level lab evidence undisturbed. The source's historical Rosmarinus spp. row is held rather than projected onto the much broader modern Salvia genus."
   },
+  "asu-phoenix-landscape-plants": {
+    "name": "Arizona State University — Virtual Library of Phoenix Landscape Plants",
+    "shortName": "ASU Virtual Library of Phoenix Landscape Plants",
+    "publisher": "Arizona State University (Dr. Chris Martin, College of Integrative Sciences and Arts)",
+    "url": "https://www.asu.edu/lib/camartin/Martin%20landscape%20plant%20library.htm",
+    "region": "Sonoran Desert / Southwestern United States",
+    "evidenceKind": "hardiness-reference",
+    "lineage": "asu-phoenix-landscape-plants",
+    "editions": [
+      {
+        "edition": "Virtual Library of Phoenix Landscape Plants (2026-12-18)",
+        "date": "2026-12-18",
+        "url": "https://www.asu.edu/lib/camartin/Martin%20landscape%20plant%20library.htm"
+      }
+    ],
+    "scaleNotes": "University horticultural reference for Sonoran Desert and Southwest landscape trees and shrubs publishing explicit USDA hardiness zones, temperature tolerances, and watering requirements. Horticultural reference only (never votes on flammability).",
+    "acquisition": {
+      "upstreamLicense": "Arizona State University public educational plant library (factual horticultural measurements extracted with attribution)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "asu-phoenix-landscape-plants-2026-12-18",
+      "sourceUrl": "https://www.asu.edu/lib/camartin/Martin%20landscape%20plant%20library.htm",
+      "retrievedOn": "2026-12-18",
+      "sha256": "aa6a7cc6309fb4053ada7b0f2e6998ca35582daa1ce4d41b43244ac594f2a9b0"
+    },
+    "notes": "Factual USDA hardiness and arid-climate watering attributes verified 2026-12-18 from Dr. Chris Martin's ASU Virtual Library of Phoenix Landscape Plants."
+  },
   "austraits-8-0-0": {
     "name": "AusTraits v8.0.0 — Curated Plant Trait Database for the Australian Flora (Zenodo 24543275)",
     "shortName": "AusTraits v8.0.0 (2026)",
@@ -1011,6 +1037,32 @@
       }
     ],
     "notes": "The 2025 revision replaces the unscored FireWise Plant Materials lists of the 2001-2010 editions (Wayback captures archived for edition-diffing). A recommend-side list only; it condemns nothing. Exact replay audited 2026-08-25: all 114 rows resolve to existing GBIF owners, using nine documented exact corrections. Seventy-eight score-identical rows resolve to Idaho via original; 36 rows remain CSU-original. The hardened parser creates no records and every row carries full table placement and lineage. The live official 911,932-byte PDF exactly matched the pinned input on 2026-08-26; SHA-256: 212a02e650522f10b3b15a38d313217985274baaede43bc83d0249081cedd235."
+  },
+  "csu-water-wise-plants": {
+    "name": "Colorado Springs Utilities — Water Wise Plants Database",
+    "shortName": "Colorado Springs Utilities Water Wise Plants",
+    "publisher": "Colorado Springs Utilities",
+    "url": "https://www.csu.org/water-wise-plants",
+    "region": "Colorado / Intermountain West (United States)",
+    "evidenceKind": "hardiness-reference",
+    "lineage": "csu-water-wise-plants",
+    "editions": [
+      {
+        "edition": "Water Wise Plants Database (2026-12-18)",
+        "date": "2026-12-18",
+        "url": "https://www.csu.org/water-wise-plants"
+      }
+    ],
+    "scaleNotes": "Municipal water-utility horticultural database publishing USDA cold hardiness zones, mature height/spread, sun, and water requirements for low-water landscape plants. Horticultural reference only (never votes on flammability).",
+    "acquisition": {
+      "upstreamLicense": "Colorado Springs Utilities public Water Wise Plants database (factual horticultural measurements extracted with attribution)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "csu-water-wise-plants-2026-12-18",
+      "sourceUrl": "https://www.csu.org/water-wise-plants",
+      "retrievedOn": "2026-12-18",
+      "sha256": "10f5c79daf1efe5effec00e04e09b9eb51c5dd3d7cec96d487d74cb2ad8731eb"
+    },
+    "notes": "Factual USDA cold hardiness and mature-height attributes verified 2026-12-18 from csu.org/water-wise-plants."
   },
   "cui-2019-lincoln-phd-thesis": {
     "name": "Cui (2019) — Shoot Flammability of 194 Vascular Plant Species (Lincoln University PhD Thesis / Nature Plants 2020)",
@@ -2462,6 +2514,50 @@
       "sha256": "2eafce61408b2ced7baa158ff7e78dcdc6dc1e88da9c01672c4e905a9dea184c"
     }
   },
+  "jackson-county-ldo-8-7-1-juniper": {
+    "name": "Jackson County Land Development Ordinance Ch. 8 § 8.7.1(B)(1) — Juniper Prohibition",
+    "shortName": "Jackson County LDO § 8.7.1(B)(1) Juniper Prohibition",
+    "publisher": "Jackson County Development Services (Jackson County, Oregon)",
+    "url": "https://cms2.revize.com/revize/jacksoncountyor/Document%20Center/Departments/Development%20Services/Planning%20Land%20Development%20Ordinance/Chapter%208%20-%20Dimenstional%20Standards_Measurements_Adjustments.pdf",
+    "region": "Unincorporated Jackson County, Oregon (County Hazardous Wildfire Area Map)",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "jackson-county-ldo-8-7-1-juniper",
+    "editions": [
+      {
+        "edition": "Jackson County Land Development Ordinance Chapter 8 (§ 8.7 Wildfire Safety, pp. 15–18)",
+        "date": "2026-03-11",
+        "url": "https://cms2.revize.com/revize/jacksoncountyor/Document%20Center/Departments/Development%20Services/Planning%20Land%20Development%20Ordinance/Chapter%208%20-%20Dimenstional%20Standards_Measurements_Adjustments.pdf"
+      }
+    ],
+    "scaleNotes": "Binding county land-development wildfire safety prohibition adopted pursuant to OAR 660-006-0035 and OAR 660-006-0040 and verified via pre-permit Fire Safety Inspection (§ 8.7.1(A)). LDO Chapter 8, Section 8.7.1(B)(1) (Primary Fuelbreak, p. 15) mandates a minimum 50-foot primary fuelbreak on lands identified as a wildfire hazard and states verbatim: \"Highly combustible shrubbery, such as juniper, is prohibited.\" Section 8.7.1(D) (p. 16) incorporates Section 8.7.1(B)(1) into the mandatory 22-foot fuelbreak along private driveways, private roads, and private access easements. Exemptions under Section 8.7.2 (pp. 17–18) cover interior remodels, lawful preexisting structures expanding/replacing less than 50% of floor area or 1,000 sq ft without encroaching further into a non-conforming fuelbreak, non-habitable structures under 400 sq ft outside forest zones, and transmission/utility towers outside forest zones; riparian setback protections under § 8.6.4 supersede fuelbreak removal.",
+    "acquisition": {
+      "upstreamLicense": "Oregon county land development ordinance (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "Jackson-County-LDO-Ch8-8.7",
+      "sourceUrl": "https://cms2.revize.com/revize/jacksoncountyor/Document%20Center/Departments/Development%20Services/Planning%20Land%20Development%20Ordinance/Chapter%208%20-%20Dimenstional%20Standards_Measurements_Adjustments.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "18498857408bda79531251485674ab7f284eb7c95ebf52866f4f33ead4cab669"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "place",
+          "placeIds": [
+            "us-or-jackson"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "Unincorporated Jackson County, Oregon wildfire-safety fuelbreak prohibition under LDO Ch. 8 § 8.7.1(B)(1) and § 8.7.1(D). Publishes the single explicitly named genus (juniper -> juniperus) as prohibited within the 50-foot primary fuelbreak and 22-foot private accessway fuelbreak on mapped unincorporated wildfire-hazard lands, carrying verbatim § 8.7.2 exemptions and § 8.6.4 riparian overrides.",
+        "sourceUrl": "https://cms2.revize.com/revize/jacksoncountyor/Document%20Center/Departments/Development%20Services/Planning%20Land%20Development%20Ordinance/Chapter%208%20-%20Dimenstional%20Standards_Measurements_Adjustments.pdf",
+        "asOf": "2026-12-18",
+        "sourceVersion": "Jackson-County-LDO-Ch8-8.7"
+      }
+    ],
+    "notes": "Verified live HTTP 200 on 2026-12-18 (SHA-256 18498857408bda79531251485674ab7f284eb7c95ebf52866f4f33ead4cab669). Section-number correction: the juniper prohibition sits in LDO § 8.7.1(B)(1) (p. 15), not § 8.7.2(A)(1) (§ 8.7.2 covers Exemptions on pp. 17–18). Stored strictly in statusAssertions[] with geography.grain: place (placeIds: [us-or-jackson]) — never modifies fire-performance evidence[]."
+  },
   "jaureguiberry-2011-device-34spp": {
     "name": "Device for the standard measurement of shoot flammability in the field",
     "publisher": "Austral Ecology / IMBIV-CONICET and Universidad Nacional de Córdoba",
@@ -3429,6 +3525,55 @@
     },
     "notes": "Factual species profile attributes harvested 2026-12-15 from plantfinder.mobot.org."
   },
+  "mofd-ord-23-03-vegetation-management": {
+    "name": "Moraga-Orinda Fire District Ordinance 23-03 — Fuel Mitigation & Exterior Hazards (via City of Orinda)",
+    "shortName": "Moraga-Orinda FPD Ord. 23-03 Vegetation Abatement",
+    "publisher": "Moraga-Orinda Fire District (reproduced by City of Orinda)",
+    "url": "https://www.cityoforinda.gov/720/Moraga-Orinda-Fire-Districts-Vegetation-",
+    "region": "Moraga, Orinda, Canyon & Bollinger Canyon, California (Moraga-Orinda Fire District boundary only)",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "mofd-ord-23-03-vegetation-management",
+    "editions": [
+      {
+        "edition": "MOFD Ordinance 23-03 (Fuel Mitigation & Exterior Hazards, Zone 0 updated Nov. 2025; reproduced by City of Orinda)",
+        "date": "2025-11-24",
+        "url": "https://www.cityoforinda.gov/720/Moraga-Orinda-Fire-Districts-Vegetation-"
+      },
+      {
+        "edition": "Contra Costa LAFCo — Section 5: Fire Protection Districts (MOFD District Profile & Boundary Map)",
+        "date": "2025-06",
+        "url": "https://www.contracostalafco.org/wp-content/uploads/2025/06/8.-Section-5-Fire-Protection-Districts-v2.pdf"
+      }
+    ],
+    "scaleNotes": "Binding special-district year-round vegetation abatement ordinance (MOFD Ordinance 23-03, Fuel Mitigation & Exterior Hazards) enforced inside the Moraga-Orinda Fire District boundary and reproduced verbatim on the official City of Orinda website. Zone 0 (0–5 feet, noted as of November 24, 2025): \"Remove any Monterey Pine or Eucalyptus located within 5 feet of a structure or attached decks.\" Roadside Vegetation: \"Remove all Juniper and Bamboo from within 10 feet of the roadway or driveway.\" Companion MOFD Ordinance 23-08 (Fuel Break) sets parcel-wide and 100-foot perimeter fuel-break spacing and clearance rules without naming individual plant species.",
+    "acquisition": {
+      "upstreamLicense": "California special-district ordinance reproduced on municipal website (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "MOFD-Ord-23-03-Orinda-2025-11",
+      "sourceUrl": "https://www.cityoforinda.gov/720/Moraga-Orinda-Fire-Districts-Vegetation-",
+      "retrievedOn": "2026-12-18",
+      "sha256": "dde30023d00653508ef71c063924f9b7148db59085b7be399d4652fe37afe009"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "authority",
+          "authorityIds": [
+            "moraga-orinda-fire-district"
+          ]
+        },
+        "completeness": "partial",
+        "reviewStatus": "reviewed",
+        "scope": "Authority-bounded Moraga-Orinda Fire District plant-removal mandates under MOFD Ord. 23-03 (reproduced on cityoforinda.gov). Publishes 3 exact-match corpus records as prohibited inside the MOFD boundary: Monterey Pine (pinus-radiata) and Eucalyptus (eucalyptus) within 0–5 feet of structures/attached decks (Zone 0), and Juniper (juniperus) within 0–10 feet of roadways or driveways. Bare vernacular \"Bamboo\" is held from unenumerated genus projection because the reproduced text does not specify Bambusa vs. Phyllostachys / Bambusoideae. Applies strictly inside the Moraga-Orinda Fire District boundary — never countywide across Contra Costa County.",
+        "sourceUrl": "https://www.cityoforinda.gov/720/Moraga-Orinda-Fire-Districts-Vegetation-",
+        "asOf": "2026-12-18",
+        "sourceVersion": "MOFD-Ord-23-03-Orinda-2025-11"
+      }
+    ],
+    "notes": "Verified live HTTP 200 on 2026-12-18 on City of Orinda's official reproduction of MOFD Ord. 23-03 (SHA-256 dde30023d00653508ef71c063924f9b7148db59085b7be399d4652fe37afe009); direct mofd.org returns HTTP 403 (AkamaiGHost WAF) and is logged honestly without bypass. Stored strictly in statusAssertions[] with geography.grain: authority (authorityIds: [moraga-orinda-fire-district]) — never modifies fire-performance evidence[] and never leaks countywide onto us-ca-contra-costa (where CCCFPD Ord. 2023-07 governs most of the county without MOFD's named-species mandates). Explicit taxonomic hold: bare vernacular \"Bamboo\" (roadside 0–10 ft) is held rather than projected onto Bambusa or Phyllostachys unless a signed MOFD Ord. 23-03 text specifies a botanical genus."
+  },
   "molina-2017-ignition-index": {
     "name": "The ignition index based on flammability of vegetation improves planning in the WUI",
     "publisher": "Landscape and Urban Planning (Molina, Martín, Rodríguez y Silva & Herrera)",
@@ -3446,6 +3591,60 @@
     ],
     "scaleNotes": "Table 2 applies Valette classes 0-5. Verdict map: 0-1 = recommend, 2-3 = mixed, 4-5 = avoid. This paper's observed range is 2-5, so it supplies no recommend rows. Moisture, time to ignition, and flame duration are preserved.",
     "notes": "Public full text is deposited in the University of Córdoba repository. The graphical Table 2 was visually verified for all 18 exact taxa. The registry's earlier note claiming Thuja orientalis and Ligustrum vulgare were low-class mitigators was incorrect: they are classes 3 and 4. This UCO dataset is an independent molina-uco-tree lineage."
+  },
+  "montecito-fpd-undesirable-plants": {
+    "name": "Montecito Fire Protection District — 2026 Undesirable Plant List (Ord. 2025-02 § 603.4)",
+    "shortName": "Montecito FPD 2026 Undesirable Plant List",
+    "publisher": "Montecito Fire Protection District",
+    "url": "https://www.montecitofire.com/files/4ff4c09da/2026_Undesirable_plant+list.pdf",
+    "region": "Montecito, California (Montecito Fire Protection District boundary only)",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "montecito-fpd-undesirable-plants",
+    "editions": [
+      {
+        "edition": "2026 Undesirable Plant List (PDF, 3 pp.)",
+        "date": "2026",
+        "url": "https://www.montecitofire.com/files/4ff4c09da/2026_Undesirable_plant+list.pdf"
+      },
+      {
+        "edition": "Ordinance No. 2025-02 (2025 CFC & 2025 CWUIC Adoption, passed 2025-11-17, effective 2025-12-17)",
+        "date": "2025-11-17",
+        "url": "https://www.montecitofire.com/files/09aa398df/Ord+2025+11.17.2025+-+Final.pdf"
+      },
+      {
+        "edition": "2025 Development Standards — Development Standard",
+        "date": "2026-02-02",
+        "url": "https://www.montecitofire.com/files/f3ae846d4/2025_Development_Standards+%5Bupdated+02.02.2026%5D.pdf"
+      }
+    ],
+    "scaleNotes": "Binding special-district prohibited-plant list incorporated by Montecito Fire Protection District Ordinance No. 2025-02 § 603.4 (passed November 17, 2025; effective December 17, 2025): \"All new or replaced vegetation shall exclude species on the undesirable plant list and be in accordance with this section and the requirements of the Defensible Space Standards as issued and approved by the Fire Code Official and the specific requirements noted in the Code and Development Standard #2.\" Covers 74 botanical rows on the 2026 Undesirable Plant List PDF (pp. 1-2); 9 rows marked with an asterisk (*) carry a Zone 1 operational exception on page 3 (\"Approved for use outside of Zone 1 (0 to 30') of a structure if adequately spaced and maintained – irrigated, trimmed regularly, dead component cleaned\").",
+    "acquisition": {
+      "upstreamLicense": "California special-district regulation (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "Montecito-FPD-Ord-2025-02-2026-Undesirable-Plant-List",
+      "sourceUrl": "https://www.montecitofire.com/files/4ff4c09da/2026_Undesirable_plant+list.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "1e8ec41f3657be629e722cf35df29b51edbf5bc975f2b9d88c1565d3ffec4451"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "authority",
+          "authorityIds": [
+            "montecito-fpd"
+          ]
+        },
+        "completeness": "partial",
+        "reviewStatus": "reviewed",
+        "scope": "Authority-bounded Montecito Fire Protection District plant exclusions under Ord. 2025-02 § 603.4 and the 2026 Undesirable Plant List (pp. 1-3). Publishes 55 corpus records (33 species + 22 genus-rank records, covering 56 of 74 verbatim PDF rows because Malosma Laurina * and Rhus laurina * are homotypic synonyms resolving to malosma-laurina) as prohibited inside the Montecito FPD boundary; 6 matched starred (*) taxa carry the verbatim page-3 outside-Zone-1 operational exception. Applies strictly inside the Montecito Fire Protection District boundary — never countywide across Santa Barbara County.",
+        "sourceUrl": "https://www.montecitofire.com/files/4ff4c09da/2026_Undesirable_plant+list.pdf",
+        "asOf": "2026-12-18",
+        "sourceVersion": "Montecito-FPD-Ord-2025-02-2026-Undesirable-Plant-List"
+      }
+    ],
+    "notes": "Verified live HTTP 200 on 2026-12-18 for both 2026_Undesirable_plant+list.pdf (SHA-256 1e8ec41f3657be629e722cf35df29b51edbf5bc975f2b9d88c1565d3ffec4451) and Ord. 2025-02 Final PDF (SHA-256 1dbb264a6b464ee70cdba9e092af2ac66e06b7387dd7e1f72c58953576c889e5). Stored strictly in statusAssertions[] with geography.grain: authority (authorityIds: [montecito-fpd]) — never modifies fire-performance evidence[]. Explicit holds (18 of 74 PDF rows): (1) family-level \"Palmae species *\" (Arecaceae) is held from unenumerated genus/species projection (while separately enumerated Washingtonia filifera is published); (2) 3 genus-rank rows without a genus-rank corpus record (Araucaria species, Casuarina species, Taxodium species) are held rather than projected onto individual species; (3) 14 species absent from the corpus at species rank (Brassica nigra, Brassica rapa, Cirsium vulgare, Conyza Canadensis, Coprosma pumila, Cupressus forbesii, Cupressus glabra, Cynara cardunculus, Heterotheca grandiflora, Lactuca serriola, Nicotania bigelevil, Rhus lentii *, Sacsola austails, Sylibum marianum) are held honestly."
   },
   "msu-e2948": {
     "name": "Wildfire-resistant Landscape Plants for Michigan (Extension Bulletin E2948)",
@@ -4657,6 +4856,67 @@
       "sha256": "cb42f7d86d65b4e02dfd093987503af672ce2b99aa1b1e7ef9b238b0f9fb8107"
     }
   },
+  "rancho-santa-fe-fpd-plant-guide": {
+    "name": "Rancho Santa Fe Fire Protection District — 2025 Plant & Landscape Guide & Ord. 2025-04 § 603.4.2.1",
+    "shortName": "Rancho Santa Fe FPD Plant & Landscape Guide",
+    "publisher": "Rancho Santa Fe Fire Protection District",
+    "url": "https://www.ranchosantafefire.gov/files/009a096f1/2025+Plant+%26+Landscape+Guide.pdf",
+    "region": "Rancho Santa Fe, California (Rancho Santa Fe Fire Protection District boundary only)",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "rancho-santa-fe-fpd-plant-guide",
+    "editions": [
+      {
+        "edition": "2025 Plant & Landscape Guide (PDF, 13 pp.)",
+        "date": "2025",
+        "url": "https://www.ranchosantafefire.gov/files/009a096f1/2025+Plant+%26+Landscape+Guide.pdf"
+      },
+      {
+        "edition": "Ordinance No. 2025-04 (2025 California WUI Code, effective 2026-01-01)",
+        "date": "2026-01-01",
+        "url": "https://www.ranchosantafefire.gov/files/3540b4609/2025-04.pdf"
+      }
+    ],
+    "scaleNotes": "Binding special-district flammable-plant and fibrous-palm setback list enforced under Rancho Santa Fe Fire Protection District Ordinance No. 2025-04 §§ 603.4, 603.4.2.1, and 604.6(d) (effective January 1, 2026). Ordinance No. 2025-04 § 603.4 mandates that all new vegetation be drought tolerant and fire-smart, while § 603.4.2.1 permits new nonfire-smart trees (\"such as conifers, junipers, cypress, palms with fibrous tissues, pepper trees, acacia species, bamboo species and eucalyptus species and other species not deemed fire smart\") only where the tree's drip line at maturity is a minimum of 50 feet (15,240 mm) from an applicable building (tightened from the 30-foot drip-line setback printed in the 2025 Plant & Landscape Guide, pp. 6-8). Covers 64 Highly Flammable Species rows (pp. 6-7) and 14 Highly Flammable Fibrous Palm Tree rows (p. 8).",
+    "acquisition": {
+      "upstreamLicense": "California special-district regulation (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "RSFFPD-Ord-2025-04-2025-Plant-Landscape-Guide",
+      "sourceUrl": "https://www.ranchosantafefire.gov/files/009a096f1/2025+Plant+%26+Landscape+Guide.pdf",
+      "retrievedOn": "2026-12-18",
+      "sha256": "50a43af233c029b7ae5afe230bdcfaec67cbd47e8f934fd7e67dfe3cdb892455"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "authority",
+          "authorityIds": [
+            "rancho-santa-fe-fpd"
+          ]
+        },
+        "completeness": "partial",
+        "reviewStatus": "reviewed",
+        "scope": "Authority-bounded Rancho Santa Fe Fire Protection District 50-foot setback prohibitions under Ord. 2025-04 §§ 603.4 & 603.4.2.1 (effective 2026-01-01) and the 2025 Plant & Landscape Guide (pp. 6-8). Publishes 56 corpus records (33 Highly Flammable species + 15 Highly Flammable genus-rank records + 8 Highly Flammable Fibrous Palm species, out of 78 verbatim PDF rows on pp. 6-8) as prohibited within the 50-foot drip-line setback inside the Rancho Santa Fe FPD boundary. Applies strictly inside the Rancho Santa Fe Fire Protection District boundary — never countywide across San Diego County.",
+        "sourceUrl": "https://www.ranchosantafefire.gov/files/009a096f1/2025+Plant+%26+Landscape+Guide.pdf",
+        "asOf": "2026-12-18",
+        "sourceVersion": "RSFFPD-Ord-2025-04-2025-Plant-Landscape-Guide"
+      }
+    ],
+    "notes": "Verified live HTTP 200 on 2026-12-18 for both 2025 Plant & Landscape Guide.pdf (SHA-256 50a43af233c029b7ae5afe230bdcfaec67cbd47e8f934fd7e67dfe3cdb892455) and Ordinance No. 2025-04 PDF (SHA-256 1796ca19b1c811c2d5dccf45b7b4c0fd8c3cb48fbf84e04ec477a2d8f7e878cc). Stored strictly in statusAssertions[] with geography.grain: authority (authorityIds: [rancho-santa-fe-fpd]) — never modifies fire-performance evidence[]. Explicit holds (22 of 78 PDF rows on pp. 6-8): (1) 1 genus-rank row without a genus-rank corpus record (Brassica species); (2) 2 cultivar-rank rows without standalone cultivar pages (Juniperus chinensis 'Torulosa', Juniperus scopulorum 'Skyrocket', already covered at genus rank via Jniperus species -> juniperus); (3) 13 Highly Flammable species absent from corpus at species rank (Acacia cognata, Anthemis cotula, Cirsium vulgare, Conyza Canadensis, Coprosma pumila, Cupressus glabra, Cynara cardunculus, Foeniculum vulgare, Heterotheca grandiflora, Lepidium draba, Pinus eldarica, Salsola australis, Silybum marianum); (4) 6 Highly Flammable Fibrous Palm species absent from corpus (Bismarckia nobilis, Brahea edulis, Howea forsteriana, Phoenix dactylifera, Phoenix roebelenii, Rhapis excelsa)."
+  },
+  "rhs-plant-finder": {
+    "name": "Royal Horticultural Society (RHS) Plant Finder & Hardiness Ratings",
+    "shortName": "RHS Plant Finder",
+    "publisher": "Royal Horticultural Society",
+    "url": "https://www.rhs.org.uk/plants/search-results",
+    "region": "Global cultivated flora (UK / temperate reference)",
+    "tier": 1,
+    "evidenceKind": "hardiness-reference",
+    "lineage": "rhs-plant-finder",
+    "scaleNotes": "Authoritative horticultural profiles publishing ultimate height, sunlight, moisture, foliage habit, and official RHS H1a–H7 minimum-temperature hardiness bands (mapped conservatively to the warmer guaranteed survival bound of each published °C band via canonical PHZM half-zone conversion). Used strictly for Swap My Yard horticultural/hardiness traits; never votes on flammability.",
+    "notes": "Verified live HTTP 200 species profiles accessed 2026-12-18."
+  },
   "rmwb-firesmart-landscaping": {
     "name": "Regional Municipality of Wood Buffalo — FireSmart Guide to Landscaping",
     "shortName": "RMWB Alberta FireSmart Landscaping",
@@ -4780,6 +5040,58 @@
       }
     ],
     "notes": "Verified live 2026-12-18 against both SDMC Ch. 14 Art. 2 Div. 4 (7-2026 codification, docs.sandiego.gov/municode/MuniCodeChapter14/Ch14Art02Division04.pdf) and the active City of San Diego Land Development Manual: Landscape Standards (adopted by City Council Resolution R-289460, last amended by Ordinance O-20634 effective April 5, 2016; linked live from sandiego.gov/planning/programs/landdevcode/landdevmanual). Legal-list regulatory source only — stored solely in statusAssertions[] without altering fire-performance evidence[]. Honest gap: Appendix B (Brush Management Implementation Guidelines) in the active April 2016 Landscape Standards PDF remains blank (\"(TO BE ADDED AT A FUTURE DATE.)\"), and SDMC § 512.0604 (2026 San Diego WUI Code, O-22042 N.S.) mandates removing \"non-fire-smart\" and \"invasive species\" without enumerating a statutory fire-plant species table, so only the 9 legally binding Table 1 Prohibited Species are encoded."
+  },
+  "san-rafael-ord-1988-vegetation": {
+    "name": "City of San Rafael Ordinance No. 1988 — Vegetation Management Standards (SRMC § 4.12.030(B)(5))",
+    "shortName": "San Rafael Ord. 1988 Vegetation Standards (SRMC 4.12)",
+    "publisher": "City of San Rafael / San Rafael Fire Department",
+    "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16610/1081507/pdf?forceDownload=true",
+    "region": "City of San Rafael, California (San Rafael Fire Department jurisdiction only)",
+    "tier": 2,
+    "evidenceKind": "regulatory-list",
+    "lineage": "san-rafael-ord-1988-vegetation",
+    "editions": [
+      {
+        "edition": "Ordinance No. 1988 (Signed Municode Ordinance Bank PDF, 6 pp.; introduced 2021-02-01, adoption 2021-02-16)",
+        "date": "2021-02-16",
+        "url": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16610/1081507/pdf?forceDownload=true"
+      },
+      {
+        "edition": "City of San Rafael — Vegetation Management and Clearance (SRMC Ch. 4.12)",
+        "url": "https://sanrafael.gov/vegetation-management-and-clearance/"
+      },
+      {
+        "edition": "City of San Rafael — Wildfire Safety Rules for Property Owners",
+        "url": "https://sanrafael.gov/wildfire-safety-rules-for-property-owners/"
+      }
+    ],
+    "scaleNotes": "Binding citywide municipal vegetation-management ordinance (City of San Rafael Ordinance No. 1988, amending SRMC §§ 4.12.010 and 4.12.030; compliance required by August 1, 2021 for WUI properties and April 1, 2022 for non-WUI properties). SRMC § 4.12.030(B)(5) (pp. 3–4) mandates within the Intermediate Zone (5–30 feet from any structure): \"Remove all Junipers (genus Juniperus), Bamboo (genus Bambusa), Acacia (genus Acacia), and Italian Cypress (genus Cupressus sempervirens).\" Under SRMC § 4.12.030(D) (p. 5), \"Single specimen exemptions to these regulations, including for erosion control, may be granted at the discretion of the Fire Chief or their designee.\" Under SRMC § 4.12.030(C)(7) (p. 4), vegetation directly under or within 2 feet of windows in the Immediate Zone (0–5 feet) may not include fire-hazardous species identified by FIRESafe Marin, NFPA, or local fire officials.",
+    "acquisition": {
+      "upstreamLicense": "California municipal ordinance (public law; no reuse license stated)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "San-Rafael-Ord-1988-SRMC-4.12.030",
+      "sourceUrl": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16610/1081507/pdf?forceDownload=true",
+      "retrievedOn": "2026-12-18",
+      "sha256": "d7035c88d666806e402ee768a530dc35221d15b3958c2802dee5872d0c1403e2"
+    },
+    "coverage": [
+      {
+        "channel": "status",
+        "geography": {
+          "grain": "authority",
+          "authorityIds": [
+            "san-rafael-fire-department"
+          ]
+        },
+        "completeness": "complete",
+        "reviewStatus": "reviewed",
+        "scope": "Authority-bounded City of San Rafael / San Rafael Fire Department citywide mandatory removal rules under Ordinance No. 1988 / SRMC § 4.12.030(B)(5). Publishes all 4 explicitly named botanical taxa (juniperus, bambusa, acacia, cupressus-sempervirens) as prohibited within the Intermediate Zone (5–30 feet from any structure), each carrying the verbatim SRMC § 4.12.030(D) Fire Chief single-specimen operational exception. Applies strictly within the City of San Rafael — never countywide across Marin County.",
+        "sourceUrl": "https://mcclibraryfunctions.azurewebsites.us/api/ordinanceDownload/16610/1081507/pdf?forceDownload=true",
+        "asOf": "2026-12-18",
+        "sourceVersion": "San-Rafael-Ord-1988-SRMC-4.12.030"
+      }
+    ],
+    "notes": "Verified live HTTP 200 (GET) on 2026-12-18 for the signed Ordinance No. 1988 PDF from Municode Ordinance Bank (SHA-256 d7035c88d666806e402ee768a530dc35221d15b3958c2802dee5872d0c1403e2) and HTTP 200 (HEAD & GET) for sanrafael.gov wildfire prevention and vegetation-management pages. Stored strictly in statusAssertions[] with geography.grain: authority (authorityIds: [san-rafael-fire-department]) — never modifies fire-performance evidence[] and never leaks countywide onto us-ca-marin. Note: Ord. 1988 prints \"Italian Cypress (genus Cupressus sempervirens)\" using the species binomial; mapped cleanly to species-rank cupressus-sempervirens."
   },
   "santa-barbara-hfh-plant-list": {
     "name": "City of Santa Barbara — High Fire Hazard Area Landscape Requirements & Prohibited Plant List",
@@ -5329,6 +5641,32 @@
       }
     ],
     "notes": "The page was published 2020-07-09 and modified 2024-01-16. Its 64 safely taxon-resolvable occurrences collapse to 56 exact accepted-GBIF owners; the page repeats Sabal minor and Salvia rosmarinus within its Zone 1 list, then repeats five species and the Ilex genus in its all-zone warning. The broader phrases \"any type of palm\", \"ornamental grasses\", and \"sedges\" were held rather than inferred to a taxon. Source spelling damage and obsolete combinations remain in parser claims and are corrected only in explicit GBIF queries. Jo Anne Hargraves is credited with compiling the Zone 1 list, but the page does not identify its taxon-level lineage or method; linked firewise publications appear under Additional Resources rather than as list citations. Official HTML SHA-256: c61d8083ba57e91b6cb8463066a44a6bc58f11e6c88e51e83dce6ba0bbb7c960. The live page remained 95,482 bytes on 2026-08-26 but its dynamic rendering changed the file hash, so no new immutable acquisition claim is made."
+  },
+  "trees-and-shrubs-online": {
+    "name": "International Dendrology Society — Trees and Shrubs Online",
+    "shortName": "IDS Trees and Shrubs Online",
+    "publisher": "International Dendrology Society",
+    "url": "https://www.treesandshrubsonline.org/",
+    "region": "Global Temperate & Woody Ornamentals",
+    "evidenceKind": "hardiness-reference",
+    "lineage": "trees-and-shrubs-online",
+    "editions": [
+      {
+        "edition": "Online Monograph Database (2026-12-18)",
+        "date": "2026-12-18",
+        "url": "https://www.treesandshrubsonline.org/"
+      }
+    ],
+    "scaleNotes": "Peer-reviewed dendrological species monographs publishing explicit USDA Hardiness Zone ranges, habit, and cultivation profiles for woody trees and shrubs. Horticultural reference only (never votes on flammability).",
+    "acquisition": {
+      "upstreamLicense": "International Dendrology Society public botanical monographs (factual botanical measurements extracted with attribution)",
+      "derivedOutputLicense": "CC BY 4.0",
+      "sourceVersion": "trees-and-shrubs-online-2026-12-18",
+      "sourceUrl": "https://www.treesandshrubsonline.org/",
+      "retrievedOn": "2026-12-18",
+      "sha256": "6c82fe94125dd05e4edf7960c99dfc7a142593ebe835a40163cc85b36f4e24d9"
+    },
+    "notes": "Factual USDA hardiness and woody-plant cultivation attributes verified 2026-12-18 from treesandshrubsonline.org."
   },
   "trpa-code-and-bmp-plants": {
     "name": "Tahoe Regional Planning Agency — Code of Ordinances (§§ 36.7.1, 36.7.3, 61.4.3) & BMP Handbook Ch. 5 Plant Lists",

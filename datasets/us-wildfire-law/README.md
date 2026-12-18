@@ -4,12 +4,13 @@ Typed, primary-cited statutory and regulatory tables compiled directly from
 FireApproved's normalized legal and review collections across **51 US states**
 (JSON & data-mirror contract **`v2.0.0`**, `schemaVersion: 2`):
 
-- **62 wildfire construction-code applications** (`construction-applications.{csv,jsonl}`) — adopted building codes, state/local WUI overlays, normalized component requirements, and typed local retrofit/amendment triggers.
-- **38 defensible-space & fuel-modification laws** (`defensible-space.{csv,jsonl}`) — vegetation clearance bands, point-of-sale inspection mandates, and cross-parcel clearance duties, kept strictly separate from construction codes.
+- **93 wildfire construction-code applications** (`construction-applications.{csv,jsonl}`) — adopted building codes, state/local WUI overlays, normalized component requirements, and typed local retrofit/amendment triggers.
+- **89 defensible-space & fuel-modification laws** (`defensible-space.{csv,jsonl}`) — vegetation clearance bands, point-of-sale inspection mandates, and cross-parcel clearance duties, kept strictly separate from construction codes.
 - **43 state wildfire insurance programs** (`insurance-programs.{csv,jsonl}`) — statutory mitigation-credit frameworks, residual markets (FAIR Plans), hardening grants, and disclosure mandates (strictly wildfire peril; non-wildfire wind, hurricane, and flood programs are excluded).
-- **10 regional & fire-district authorities** (`authorities.{csv,jsonl}`) — overlapping fire protection districts, regional planning agencies, and national scenic area commissions whose boundaries span county or state lines.
-- **341 local & authority planting-law assertions** (`local-plant-law.{csv,jsonl}`) — municipal prohibited-flammable-plant lists and regional agency landscape compliance lists (`grain: "place"` and `grain: "authority"`).
+- **31 regional & fire-district authorities** (`authorities.{csv,jsonl}`) — overlapping fire protection districts, regional planning agencies, and national scenic area commissions whose boundaries span county or state lines.
+- **460 local & authority planting-law assertions** (`local-plant-law.{csv,jsonl}`) — municipal prohibited-flammable-plant lists and regional agency landscape compliance lists (`grain: "place"` and `grain: "authority"`).
 - **159 G6 jurisdiction dimension review receipts** (`jurisdiction-reviews.{csv,jsonl}`) — primary-sourced `sourced-none` determinations documenting states reviewed with no statewide code, planting law, credit framework, or fire residual pool.
+- **153 WUI building-component requirements** (`wui-requirements.{csv,jsonl}`) — primary-cited construction requirements across CWUIC, IWUIC (2018/2021/2024), Colorado CWRC 2025, Oregon ORSC R327, local WUI codes, and IBHS Wildfire Prepared Home, resolving every `requirementIds[]` foreign key in `construction-applications.jsonl`.
 
 Unlike the rulemaking tracker in [`datasets/us-wui-ordinances/`](../us-wui-ordinances/),
 every row here models a normalized statutory or regulatory instrument with
@@ -25,19 +26,22 @@ appear in these tables.
 
 | File | Rows | What it is |
 |---|---|---|
-| `construction-applications.csv` | 62 | Flat table of adopted and local-option wildfire construction-code applications, geographic scopes, effective dates, requirement counts, typed local amendment counts, and primary official citations. |
-| `construction-applications.jsonl` | 62 | Lossless per-application records preserving full `requirementIds[]`, `requirementScopes[]`, `requirementCrosswalk[]`, `projectTriggers[]`, typed `localAmendments[]`, and `supportingSources[]`. |
-| `defensible-space.csv` | 38 | Flat table of statutory defensible-space and hazardous-vegetation clearance laws, applicability triggers, clearance zone bands, enforcement agencies, and cross-parcel duty flags. |
-| `defensible-space.jsonl` | 38 | Lossless per-law records preserving structured `zones[]` distance bands and conditions, `crossParcelDuty`, `triggers[]`, and `supportingSources[]`. |
+| `construction-applications.csv` | 93 | Flat table of adopted and local-option wildfire construction-code applications, geographic scopes, effective dates, requirement counts, typed local amendment counts, and primary official citations. |
+| `construction-applications.jsonl` | 93 | Lossless per-application records preserving full `requirementIds[]`, `requirementScopes[]`, `requirementCrosswalk[]`, `projectTriggers[]`, typed `localAmendments[]`, and `supportingSources[]`. |
+| `defensible-space.csv` | 89 | Flat table of statutory defensible-space and hazardous-vegetation clearance laws, applicability triggers, clearance zone bands, enforcement agencies, and cross-parcel duty flags. |
+| `defensible-space.jsonl` | 89 | Lossless per-law records preserving structured `zones[]` distance bands and conditions, `crossParcelDuty`, `triggers[]`, and `supportingSources[]`. |
 | `insurance-programs.csv` | 43 | Flat table of state wildfire insurance frameworks, residual markets, hardening grants, and disclosure mandates with statute citations, measure counts, and appeal-rights flags. |
 | `insurance-programs.jsonl` | 43 | Lossless per-program records preserving structured `measures[]`, statutory `appealRights`, and full `sources[]` arrays. |
-| `authorities.csv` | 10 | Flat table of overlapping fire protection districts, regional agencies, and scenic commissions with overlapped `placeIds` and official boundary map URLs. |
-| `authorities.jsonl` | 10 | Lossless per-authority records preserving `placeIds[]`, `boundary`, and full `sources[]`. |
-| `local-plant-law.csv` | 341 | Flat table of local jurisdiction (`place`) and regional agency (`authority`) planting-law assertions (prohibited flammable plants and statutory landscape lists). |
-| `local-plant-law.jsonl` | 341 | Lossless per-assertion planting-law records preserving `regulatoryConditions[]`, `sourceDesignation`, `associatedReferences[]`, and `taxonProjection`. |
+| `authorities.csv` | 31 | Flat table of overlapping fire protection districts, regional agencies, and scenic commissions with overlapped `placeIds` and official boundary map URLs. |
+| `authorities.jsonl` | 31 | Lossless per-authority records preserving `placeIds[]`, `boundary`, and full `sources[]`. |
+| `local-plant-law.csv` | 460 | Flat table of local jurisdiction (`place`) and regional agency (`authority`) planting-law assertions (prohibited flammable plants and statutory landscape lists). |
+| `local-plant-law.jsonl` | 460 | Lossless per-assertion planting-law records preserving `regulatoryConditions[]`, `sourceDesignation`, `associatedReferences[]`, and `taxonProjection`. |
 | `jurisdiction-reviews.csv` | 159 | Flat table of G6 jurisdiction review receipts documenting primary-sourced `sourced-none` determinations per law dimension. |
 | `jurisdiction-reviews.jsonl` | 159 | Lossless per-review receipts preserving full `sources[]` citation arrays and canonical place URLs. |
-| `croissant.json` | — | MLCommons Croissant 1.1 metadata describing all six CSV RecordSets, column data types, foreign-key joins to `authorities.authorityId`, and SHA-256 file digests. |
+| `wui-requirements.csv` | 153 | Flat table of normalized WUI building-component requirements, code/standard instruments, assembly categories, quoted thresholds, and primary source citations. |
+| `wui-requirements.jsonl` | 153 | Lossless per-requirement records preserving structured `constraints[]`, `appliesToCategories[]`, `relatedStandards[]`, and full `source` citations. |
+| `explore-us-wildfire-law.ipynb` | — | Starter Jupyter notebook demonstrating 51-state coverage analysis, typed remodel trigger queries, authority overlays, local plant bans, and WUI requirement joins. |
+| `croissant.json` | — | MLCommons Croissant 1.1 metadata describing all seven CSV RecordSets, column data types, foreign-key joins to `authorities.authorityId`, and SHA-256 file digests. |
 
 Join `construction-applications.authorityId` and `defensible-space.authorityId` to `authorities.authorityId` whenever `geographicScope` is `authority-area`.
 
@@ -170,6 +174,27 @@ Join `construction-applications.authorityId` and `defensible-space.authorityId` 
 | `checked_on` | ISO YYYY-MM-DD date the primary sources for this review receipt were checked |
 | `source_urls` | Pipe-separated official URLs consulted to establish this review determination |
 
+## Columns — `wui-requirements.csv`
+
+| Column | Meaning |
+|---|---|
+| `requirementId` | Stable FireApproved requirement identifier referenced by construction-applications requirementIds[] |
+| `instrumentId` | Identifier of the underlying building code, WUI standard, or program (e.g. cwuic, iwuic-2024, cwrc-2025, ibhs-wph) |
+| `kind` | Requirement classification (code, program, guidance) |
+| `shortName` | Concise human-readable label for this building-component requirement |
+| `title` | Full primary-sourced title and section citation of the WUI requirement |
+| `jurisdiction` | Jurisdictional or standard scope label printed in the requirement record |
+| `placeIds` | Pipe-separated FireApproved jurisdiction identifiers where this requirement applies directly (blank for model/national standards) |
+| `appliesToCategories` | Pipe-separated building assembly categories governed by this requirement (e.g. roofing, siding, vents, decking, windows, doors, eaves, gutters, fencing, landscaping) |
+| `relatedStandards` | Pipe-separated FireApproved standard slugs cited by this requirement (e.g. astm-e84, astm-e2886, sfm-12-7a-1, cwuic, iwuic) |
+| `quotedText` | Verbatim quoted requirement language or key prescriptive threshold from the primary code or standard |
+| `summary` | Plain-language primary-sourced summary of the requirement scope and compliance path |
+| `sourceTitle` | Title of the primary official code, standard, or agency document cited |
+| `sourcePublisher` | Publishing code body, state agency, or standards organization |
+| `sourceUrl` | Canonical public URL of the cited code section or standard document |
+| `lastVerified` | ISO YYYY-MM-DD date the requirement citation was last verified against the primary document |
+| `requirementPage` | Canonical FireApproved requirements directory anchor URL for this requirement |
+
 ## What this is not
 
 - **Not legal advice or a parcel-level permit determination.** Many rules carry
@@ -207,9 +232,10 @@ verdict you have to take on faith.
 It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
-  One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
-  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
+  Briefings for all 51 US states/DC plus 119 local jurisdictions and 31 regional
+  or fire-district authorities covering what adopted codes
+  [actually say](https://fireapproved.com/requirements/) (153 primary-cited WUI
+  requirements) alongside 125 tracked state and local WUI ordinances.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
   or [by the source that rated it](https://fireapproved.com/plants/source/),

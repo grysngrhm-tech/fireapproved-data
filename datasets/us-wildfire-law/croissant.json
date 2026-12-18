@@ -51,7 +51,7 @@
   },
   "@type": "sc:Dataset",
   "name": "US Wildfire Law Registry — Construction Codes, Defensible Space, Insurance & Authorities",
-  "description": "Typed statutory and regulatory dataset across 51 US states: 62 wildfire construction-code applications, 38 defensible-space laws, 43 state wildfire insurance programs, 10 regional/fire-district authorities, 341 local/authority planting-law assertions, and 159 G6 jurisdiction review receipts, generated directly from FireApproved's primary-cited law collections with explicit scope predicates and verification dates.",
+  "description": "Typed statutory and regulatory dataset across 51 US states: 93 wildfire construction-code applications, 89 defensible-space laws, 43 state wildfire insurance programs, 31 regional/fire-district authorities, 460 local/authority planting-law assertions, 159 G6 jurisdiction review receipts, and 153 WUI building-component requirements, generated directly from FireApproved's primary-cited law collections with explicit scope predicates and verification dates.",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/places/",
@@ -86,8 +86,8 @@
       "name": "construction-applications.csv",
       "contentUrl": "construction-applications.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "62075 B",
-      "sha256": "785da2095724b94675073620a7dfbdcfd33e584c0775926fc2843fd637ce89c9"
+      "contentSize": "102549 B",
+      "sha256": "2bac00c74f03aabb6fe24fa52f8b87601298526c53b31b29252ac648148a07ed"
     },
     {
       "@type": "cr:FileObject",
@@ -95,8 +95,8 @@
       "name": "construction-applications.jsonl",
       "contentUrl": "construction-applications.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "485758 B",
-      "sha256": "cbcfa8df244455b16c8573dd47d987ee55f85c09d00d3f46fd82a94105edbc13"
+      "contentSize": "690717 B",
+      "sha256": "5d4706ca631328210ea65dbbec9bc4d9c4df26e1637b69c6fdbf2e0aa817f238"
     },
     {
       "@type": "cr:FileObject",
@@ -104,8 +104,8 @@
       "name": "defensible-space.csv",
       "contentUrl": "defensible-space.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "83869 B",
-      "sha256": "3136de05c45a85238e9febb1649a82cb0aa254c52011c843d8a2f5aea2b24c16"
+      "contentSize": "194055 B",
+      "sha256": "f6fa043c317107425b0be0d9c70f0513d05d66b3ea7a643b57e440e06a0ab263"
     },
     {
       "@type": "cr:FileObject",
@@ -113,8 +113,8 @@
       "name": "defensible-space.jsonl",
       "contentUrl": "defensible-space.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "218501 B",
-      "sha256": "7616b22c638bbcdad50250502094ca6a7125e10c4579da45a3ac43d9c6ae08a5"
+      "contentSize": "496484 B",
+      "sha256": "089686154b1f2b2580ccd44ac90674a6ab3059fd6c29d2254270fa75af77f74f"
     },
     {
       "@type": "cr:FileObject",
@@ -140,8 +140,8 @@
       "name": "authorities.csv",
       "contentUrl": "authorities.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "4963 B",
-      "sha256": "614546fb203ab061d47bf41b2952069a9d9e2a8ef955db8a12dfa149a16dc80d"
+      "contentSize": "15712 B",
+      "sha256": "2dd7ae8287f4430f160e86fedbb295712686c49c95c6e353547250609d1c4682"
     },
     {
       "@type": "cr:FileObject",
@@ -149,8 +149,8 @@
       "name": "authorities.jsonl",
       "contentUrl": "authorities.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "13182 B",
-      "sha256": "3fb5c088bd98c3b7de3dac72a3d8b50c7eab0aa09f6caf833271f232bf5a851a"
+      "contentSize": "44133 B",
+      "sha256": "713dc994f4349d39784d2c95a848abbd35e9a4b12baed9d0d4e0fa8fad884232"
     },
     {
       "@type": "cr:FileObject",
@@ -158,8 +158,8 @@
       "name": "local-plant-law.csv",
       "contentUrl": "local-plant-law.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "248228 B",
-      "sha256": "7a264d7c8c5c86853ab19bdb9a14ae8e3c1ec822b0dd9c7cadc7c298971fea9b"
+      "contentSize": "382952 B",
+      "sha256": "deb3a7d69a5d4475c85c51a983c19206135047e61078971ab0b1de83a165d6f1"
     },
     {
       "@type": "cr:FileObject",
@@ -167,8 +167,8 @@
       "name": "local-plant-law.jsonl",
       "contentUrl": "local-plant-law.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "775343 B",
-      "sha256": "d46062f6c8f09981163cbeace1854e96f8bd87c7c494c51713b45ad6940c9ee2"
+      "contentSize": "1174469 B",
+      "sha256": "53347e3c8fce62d897408d08e18658e0fe6be1b99c8842fbb4688730f4940b1c"
     },
     {
       "@type": "cr:FileObject",
@@ -187,6 +187,24 @@
       "encodingFormat": "application/jsonl",
       "contentSize": "164306 B",
       "sha256": "4443f7ebc8a8018538e7b8f043a8d2eaf17666ec3e17cc0910e84c3d399f2ea6"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "wui-requirements.csv",
+      "name": "wui-requirements.csv",
+      "contentUrl": "wui-requirements.csv",
+      "encodingFormat": "text/csv",
+      "contentSize": "113962 B",
+      "sha256": "c8cd3148d34725e832de37d0cb07af54b320b6eba61725e857b5f90ac4b2a415"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "wui-requirements.jsonl",
+      "name": "wui-requirements.jsonl",
+      "contentUrl": "wui-requirements.jsonl",
+      "encodingFormat": "application/jsonl",
+      "contentSize": "227094 B",
+      "sha256": "710eded335132a6cf5928fe7a9aaf43c5fe590fde358906b3eda0647bc247b77"
     }
   ],
   "recordSet": [
@@ -194,7 +212,7 @@
       "@type": "cr:RecordSet",
       "@id": "construction-applications",
       "name": "construction-applications",
-      "description": "62 primary-cited US state and local wildfire construction-code applications (building codes, WUI overlays, and typed local amendments). Join authorityId to authorities.authorityId.",
+      "description": "93 primary-cited US state and local wildfire construction-code applications (building codes, WUI overlays, and typed local amendments). Join authorityId to authorities.authorityId.",
       "key": {
         "@id": "construction-applications/applicationId"
       },
@@ -555,7 +573,7 @@
       "@type": "cr:RecordSet",
       "@id": "defensible-space",
       "name": "defensible-space",
-      "description": "38 primary-cited US state and local defensible-space and hazardous-vegetation ordinances (strictly separated from construction codes per G5). Join authorityId to authorities.authorityId.",
+      "description": "89 primary-cited US state and local defensible-space and hazardous-vegetation ordinances (strictly separated from construction codes per G5). Join authorityId to authorities.authorityId.",
       "key": {
         "@id": "defensible-space/defensibleSpaceId"
       },
@@ -1257,7 +1275,7 @@
       "@type": "cr:RecordSet",
       "@id": "authorities",
       "name": "authorities",
-      "description": "10 overlapping fire protection districts, regional planning agencies, and national scenic area commissions (G8 authority overlays).",
+      "description": "31 overlapping fire protection districts, regional planning agencies, and national scenic area commissions (G8 authority overlays).",
       "key": {
         "@id": "authorities/authorityId"
       },
@@ -1478,7 +1496,7 @@
       "@type": "cr:RecordSet",
       "@id": "local-plant-law",
       "name": "local-plant-law",
-      "description": "341 primary-cited local jurisdiction and regional authority planting-law assertions (prohibited flammable plants and statutory landscape lists at place and authority grain).",
+      "description": "460 primary-cited local jurisdiction and regional authority planting-law assertions (prohibited flammable plants and statutory landscape lists at place and authority grain).",
       "field": [
         {
           "@type": "cr:Field",
@@ -1740,6 +1758,257 @@
             },
             "extract": {
               "column": "source_urls"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "wui-requirements",
+      "name": "wui-requirements",
+      "description": "153 primary-cited WUI building-component requirements across CWUIC, IWUIC (2018/2021/2024), Colorado CWRC 2025, Oregon ORSC R327, local WUI codes, and IBHS Wildfire Prepared Home.",
+      "key": {
+        "@id": "wui-requirements/requirementId"
+      },
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/requirementId",
+          "name": "requirementId",
+          "description": "Stable FireApproved requirement identifier referenced by construction-applications requirementIds[]",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "requirementId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/instrumentId",
+          "name": "instrumentId",
+          "description": "Identifier of the underlying building code, WUI standard, or program (e.g. cwuic, iwuic-2024, cwrc-2025, ibhs-wph)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "instrumentId"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/kind",
+          "name": "kind",
+          "description": "Requirement classification (code, program, guidance)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "kind"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/shortName",
+          "name": "shortName",
+          "description": "Concise human-readable label for this building-component requirement",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "shortName"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/title",
+          "name": "title",
+          "description": "Full primary-sourced title and section citation of the WUI requirement",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "title"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/jurisdiction",
+          "name": "jurisdiction",
+          "description": "Jurisdictional or standard scope label printed in the requirement record",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "jurisdiction"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/placeIds",
+          "name": "placeIds",
+          "description": "Pipe-separated FireApproved jurisdiction identifiers where this requirement applies directly (blank for model/national standards)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "placeIds"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/appliesToCategories",
+          "name": "appliesToCategories",
+          "description": "Pipe-separated building assembly categories governed by this requirement (e.g. roofing, siding, vents, decking, windows, doors, eaves, gutters, fencing, landscaping)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "appliesToCategories"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/relatedStandards",
+          "name": "relatedStandards",
+          "description": "Pipe-separated FireApproved standard slugs cited by this requirement (e.g. astm-e84, astm-e2886, sfm-12-7a-1, cwuic, iwuic)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "relatedStandards"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/quotedText",
+          "name": "quotedText",
+          "description": "Verbatim quoted requirement language or key prescriptive threshold from the primary code or standard",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "quotedText"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/summary",
+          "name": "summary",
+          "description": "Plain-language primary-sourced summary of the requirement scope and compliance path",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "summary"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/sourceTitle",
+          "name": "sourceTitle",
+          "description": "Title of the primary official code, standard, or agency document cited",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "sourceTitle"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/sourcePublisher",
+          "name": "sourcePublisher",
+          "description": "Publishing code body, state agency, or standards organization",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "sourcePublisher"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/sourceUrl",
+          "name": "sourceUrl",
+          "description": "Canonical public URL of the cited code section or standard document",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "sourceUrl"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/lastVerified",
+          "name": "lastVerified",
+          "description": "ISO YYYY-MM-DD date the requirement citation was last verified against the primary document",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "lastVerified"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "wui-requirements/requirementPage",
+          "name": "requirementPage",
+          "description": "Canonical FireApproved requirements directory anchor URL for this requirement",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "wui-requirements.csv"
+            },
+            "extract": {
+              "column": "requirementPage"
             }
           }
         }

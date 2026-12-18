@@ -51,7 +51,7 @@
   },
   "@type": "sc:Dataset",
   "name": "Plant flammability evidence directory",
-  "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+  "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/plants/",
@@ -93,8 +93,8 @@
       "name": "plant-sources.csv",
       "contentUrl": "plant-sources.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "208716 B",
-      "sha256": "d4acd4a321834826ace89c8729eddf4965dbbcd48de7f3fb2e826e55e03005b3"
+      "contentSize": "223582 B",
+      "sha256": "591641350f402e43178e7c662de36788c5a2d7d8f85b4e302c8f8a687e20d9da"
     },
     {
       "@type": "cr:FileObject",
@@ -129,8 +129,8 @@
       "name": "plant-sources.json",
       "contentUrl": "plant-sources.json",
       "encodingFormat": "application/json",
-      "contentSize": "418991 B",
-      "sha256": "1194838e85aa8ad22b36319ce6fea1a2e1c998ccb816d158d9a8a6398ccbfd58"
+      "contentSize": "446926 B",
+      "sha256": "30d66d21e9cd21af3b9850591bb389be2263f9a8b79020090e2935106f8604ea"
     }
   ],
   "recordSet": [

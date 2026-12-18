@@ -3,7 +3,7 @@
 Primary-cited tracking dataset of **125 state and local
 wildfire building-code, defensible-space, Zone 0, and hazard-mapping ordinances**
 across **25 US states** and
-**74 local jurisdictions**
+**76 local jurisdictions**
 (counties, cities, and fire districts), compiled by
 [FireApproved.com](https://fireapproved.com/places/).
 
@@ -23,7 +23,7 @@ the `stage` field so proposals never contaminate active-code determinations.
   each with a JSON twin at `/places/{state}.json` or `/places/{state}/{local}.json`)
 - **Methodology:** https://fireapproved.com/methodology/
 - **Records (`v2.0.0` / `v2026.12.18`):** 125 ordinances
-  across 25 states and 74 local jurisdictions.
+  across 25 states and 76 local jurisdictions.
 - **Published copies:** [Zenodo](https://doi.org/10.5281/zenodo.25277511) · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances)
 
 ## Files
@@ -86,9 +86,10 @@ verdict you have to take on faith.
 It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
-  One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
-  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
+  Briefings for all 51 US states/DC plus 119 local jurisdictions and 31 regional
+  or fire-district authorities covering what adopted codes
+  [actually say](https://fireapproved.com/requirements/) (153 primary-cited WUI
+  requirements) alongside 125 tracked state and local WUI ordinances.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
   or [by the source that rated it](https://fireapproved.com/plants/source/),

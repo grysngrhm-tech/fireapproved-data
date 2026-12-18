@@ -20,7 +20,7 @@
       "path": "datasets/plants-evidence/plants-evidence.csv",
       "format": "csv",
       "title": "Plant flammability evidence directory",
-      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "homepage": "https://fireapproved.com/plants/"
     },
     {
@@ -28,7 +28,7 @@
       "path": "datasets/plants-evidence/plant-sources.csv",
       "format": "csv",
       "title": "Plant flammability evidence directory",
-      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "homepage": "https://fireapproved.com/plants/"
     },
     {
@@ -36,7 +36,7 @@
       "path": "datasets/plants-evidence/plants-feis.csv",
       "format": "csv",
       "title": "Plant flammability evidence directory",
-      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "homepage": "https://fireapproved.com/plants/"
     },
     {
@@ -44,7 +44,7 @@
       "path": "datasets/plants-evidence/plants-maintenance.csv",
       "format": "csv",
       "title": "Plant flammability evidence directory",
-      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "homepage": "https://fireapproved.com/plants/"
     },
     {
@@ -52,7 +52,7 @@
       "path": "datasets/plants-evidence/plants-evidence.jsonl",
       "format": "jsonl",
       "title": "Plant flammability evidence directory",
-      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "homepage": "https://fireapproved.com/plants/"
     },
     {
@@ -60,7 +60,7 @@
       "path": "datasets/plants-evidence/plant-sources.json",
       "format": "json",
       "title": "Plant flammability evidence directory",
-      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 210 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
+      "description": "3848 taxa carrying 30242 cited flammability evidence rows from 219 registered sources, plus 1081 USFS FEIS fire-ecology assertions (430 species) and 1302 source-attributed maintenance assertions. Each row keeps the source's own wording of its finding, edition, and access date. Classifications are computed from cited evidence by a published rule, never hand-assigned.",
       "homepage": "https://fireapproved.com/plants/"
     },
     {
@@ -68,7 +68,7 @@
       "path": "datasets/us-wildfire-law/construction-applications.csv",
       "format": "csv",
       "title": "US wildfire construction-code applications (CSV)",
-      "description": "62 primary-cited US state and local wildfire construction-code applications with geographic scope, effective dates, requirement counts, and typed local amendment counts.",
+      "description": "93 primary-cited US state and local wildfire construction-code applications with geographic scope, effective dates, requirement counts, and typed local amendment counts.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -76,7 +76,7 @@
       "path": "datasets/us-wildfire-law/construction-applications.jsonl",
       "format": "jsonl",
       "title": "US wildfire construction-code applications (JSONL)",
-      "description": "Lossless JSONL records for all 62 wildfire construction-code applications including requirement scopes, crosswalks, project triggers, and typed local amendments.",
+      "description": "Lossless JSONL records for all 93 wildfire construction-code applications including requirement scopes, crosswalks, project triggers, and typed local amendments.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -84,7 +84,7 @@
       "path": "datasets/us-wildfire-law/defensible-space.csv",
       "format": "csv",
       "title": "US wildfire defensible-space laws (CSV)",
-      "description": "38 primary-cited US state and local defensible-space and hazardous-vegetation laws with applicability categories, clearance bands, and cross-parcel duty flags.",
+      "description": "89 primary-cited US state and local defensible-space and hazardous-vegetation laws with applicability categories, clearance bands, and cross-parcel duty flags.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -92,7 +92,7 @@
       "path": "datasets/us-wildfire-law/defensible-space.jsonl",
       "format": "jsonl",
       "title": "US wildfire defensible-space laws (JSONL)",
-      "description": "Lossless JSONL records for all 38 defensible-space laws including structured distance zones, triggers, and cross-parcel duties.",
+      "description": "Lossless JSONL records for all 89 defensible-space laws including structured distance zones, triggers, and cross-parcel duties.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -116,7 +116,7 @@
       "path": "datasets/us-wildfire-law/authorities.csv",
       "format": "csv",
       "title": "US regional & fire-district wildfire authorities (CSV)",
-      "description": "10 overlapping fire protection districts, regional planning agencies, and national scenic area commissions with boundary sources and overlapped jurisdiction ids.",
+      "description": "31 overlapping fire protection districts, regional planning agencies, and national scenic area commissions with boundary sources and overlapped jurisdiction ids.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -124,7 +124,7 @@
       "path": "datasets/us-wildfire-law/authorities.jsonl",
       "format": "jsonl",
       "title": "US regional & fire-district wildfire authorities (JSONL)",
-      "description": "Lossless JSONL records for all 10 regional and fire-district authority overlays.",
+      "description": "Lossless JSONL records for all 31 regional and fire-district authority overlays.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -132,7 +132,7 @@
       "path": "datasets/us-wildfire-law/local-plant-law.csv",
       "format": "csv",
       "title": "US local & authority wildfire planting-law assertions (CSV)",
-      "description": "341 primary-cited local jurisdiction and regional authority planting-law assertions (prohibited flammable plants and statutory landscape lists).",
+      "description": "460 primary-cited local jurisdiction and regional authority planting-law assertions (prohibited flammable plants and statutory landscape lists).",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -140,7 +140,7 @@
       "path": "datasets/us-wildfire-law/local-plant-law.jsonl",
       "format": "jsonl",
       "title": "US local & authority wildfire planting-law assertions (JSONL)",
-      "description": "Lossless JSONL records for all 341 place-grain and authority-grain planting-law assertions including structured regulatory conditions and designations.",
+      "description": "Lossless JSONL records for all 460 place-grain and authority-grain planting-law assertions including structured regulatory conditions and designations.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -160,11 +160,27 @@
       "homepage": "https://fireapproved.com/places/"
     },
     {
+      "name": "us-wildfire-law-wui-requirements-csv",
+      "path": "datasets/us-wildfire-law/wui-requirements.csv",
+      "format": "csv",
+      "title": "US WUI building-component code & standard requirements (CSV)",
+      "description": "153 primary-cited WUI building-component requirements across CWUIC, IWUIC, CWRC, ORSC R327, local WUI codes, and IBHS Wildfire Prepared Home.",
+      "homepage": "https://fireapproved.com/places/"
+    },
+    {
+      "name": "us-wildfire-law-wui-requirements-jsonl",
+      "path": "datasets/us-wildfire-law/wui-requirements.jsonl",
+      "format": "jsonl",
+      "title": "US WUI building-component code & standard requirements (JSONL)",
+      "description": "Lossless JSONL records for all 153 WUI building-component requirements including structured compliance constraints and primary citations.",
+      "homepage": "https://fireapproved.com/places/"
+    },
+    {
       "name": "us-wui-ordinances-us-wui-ordinances-csv",
       "path": "datasets/us-wui-ordinances/us-wui-ordinances.csv",
       "format": "csv",
       "title": "US Wildland-Urban Interface (WUI) ordinances & code tracker",
-      "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinance tracker records across 25 US states and 74 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
+      "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinance tracker records across 25 US states and 76 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
       "homepage": "https://fireapproved.com/places/"
     },
     {
@@ -172,7 +188,7 @@
       "path": "datasets/us-wui-ordinances/us-wui-ordinances.jsonl",
       "format": "jsonl",
       "title": "US Wildland-Urban Interface (WUI) ordinances & code tracker",
-      "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinance tracker records across 25 US states and 74 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
+      "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinance tracker records across 25 US states and 76 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
       "homepage": "https://fireapproved.com/places/"
     },
     {

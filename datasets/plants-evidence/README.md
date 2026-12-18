@@ -3,7 +3,7 @@
 The FireApproved plant flammability citation corpus as machine-readable
 evidence records: **3,848 taxa**
 carrying **30,242 cited
-flammability evidence rows** from **210 registered
+flammability evidence rows** from **219 registered
 primary sources**, paired with **1,081
 USFS FEIS fire-ecology assertions** across **430 species**
 and **1,302
@@ -21,12 +21,12 @@ registry, so you can recompute or re-weigh it yourself.**
 - **Methodology:** https://fireapproved.com/methodology/
 - **Records (`v2.0.0` / `v2026.12.18`):** 3,848 taxa,
   30,242 flammability evidence rows,
-  210 registered sources,
+  219 registered sources,
   1,081 FEIS fire-ecology assertions,
   1,302 maintenance assertions.
 - **Coverage:** source documents dated 1968 through 2026-12-18
   (23,414 of 30,242 rows carry a document date).
-  210 sources across the United States, Europe, the
+  219 sources across the United States, Europe, the
   Mediterranean, Australia, New Zealand, South America, and other named regions.
   Not a global flora census.
 - **Published copies (evergreen Concept DOI):**
@@ -39,7 +39,7 @@ registry, so you can recompute or re-weigh it yourself.**
 | File | What it is |
 |---|---|
 | `plants-evidence.csv` | **Start here.** One row per flammability evidence row (30,242), flattened and ready to load. Carries the plant's `canonicalUrl` and `sourcePage` on every row. |
-| `plant-sources.csv` | The primary source registry, one row per source (210). Join key is `slug`. |
+| `plant-sources.csv` | The primary source registry, one row per source (219). Join key is `slug`. |
 | `plants-feis.csv` | Grounded USFS Fire Effects Information System (FEIS) species fire-ecology assertions (1,081 rows across 430 species). |
 | `plants-maintenance.csv` | Source-attributed flammability maintenance assertions — pruning, irrigation, debris removal, spacing (1,302 rows across 1,058 plants). |
 | `plants-evidence.jsonl` | Structured per-plant records strictly scoped to botanical taxonomy, flammability evidence & traits, USFS FEIS fire ecology, and maintenance assertions. |
@@ -105,7 +105,7 @@ remain exclusively on [fireapproved.com](https://fireapproved.com/plants/).
 | `slug` | Join key |
 | `name`, `publisher`, `url` | The document, who published it, where it is |
 | `region` | Geographic scope the source speaks to |
-| `tier` | Evidence tier. Tier 1 sources classify; others corroborate. Unset where the source states no method or is a reference-only source (32 of 210) |
+| `tier` | Evidence tier. Tier 1 sources classify; others corroborate. Unset where the source states no method or is a reference-only source (35 of 219) |
 | `evidenceKind` | `lab-tested`, `field-trial`, `post-fire-survey`, `expert-curated`, and similar |
 | `lineage` | The root this source's findings trace to. Sources sharing a lineage are **not** independent |
 | `editions` | Editions and dates, flattened; intact as an array in `plant-sources.json` |
@@ -146,9 +146,10 @@ verdict you have to take on faith.
 It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
-  One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
-  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
+  Briefings for all 51 US states/DC plus 119 local jurisdictions and 31 regional
+  or fire-district authorities covering what adopted codes
+  [actually say](https://fireapproved.com/requirements/) (153 primary-cited WUI
+  requirements) alongside 125 tracked state and local WUI ordinances.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
   or [by the source that rated it](https://fireapproved.com/plants/source/),

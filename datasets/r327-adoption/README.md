@@ -29,9 +29,10 @@ verdict you have to take on faith.
 It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
-  One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
-  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
+  Briefings for all 51 US states/DC plus 119 local jurisdictions and 31 regional
+  or fire-district authorities covering what adopted codes
+  [actually say](https://fireapproved.com/requirements/) (153 primary-cited WUI
+  requirements) alongside 125 tracked state and local WUI ordinances.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
   or [by the source that rated it](https://fireapproved.com/plants/source/),

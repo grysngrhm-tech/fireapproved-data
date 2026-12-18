@@ -7,6 +7,28 @@ source of truth; each entry here says what changed in the mirror.
 Versions are dated snapshots (`YYYY.MM.DD`), matching `version` in
 `datapackage.json` and `dataset.jsonld`.
 
+## v2.1.0 (2026.12.18) — Core 4 Citation Pillars (`us-wildfire-law` 7-Table Expansion & Arc 4–5 Corpus)
+
+Additive release under JSON & data-mirror contract **`v2.0.0`** (`schemaVersion: 2`),
+graduating **`us-wildfire-law`** to our 4th external Citation Pillar with a new 7th
+self-contained `wui-requirements` table and starter notebook alongside expanded
+Arc 4 + Arc 5 statutory and plant-source coverage:
+
+- **`us-wildfire-law` (Expanded 7 Typed Tables + Starter Notebook)** — Covers all
+  `51` US states/DC and `119` earned local jurisdictions (`1,028` total rows across
+  7 RFC-4180 CSV + lossless JSONL tables + validated MLCommons Croissant 1.1):
+  - `construction-applications.{csv,jsonl}`: **`62 → 93`** (`+31` adopted county/city/FPD WUI construction codes across CA, CO, UT, NV, OR, MT, NM, AZ);
+  - `defensible-space.{csv,jsonl}`: **`38 → 89`** (`+51` decoupled defensible-space & fuel-modification statutes);
+  - `authorities.{csv,jsonl}`: **`10 → 31`** (`+21` G8 Fire Protection Districts & regional authorities);
+  - `insurance-programs.{csv,jsonl}`: **`43`** wildfire insurance credit frameworks, FAIR Plans / residual markets, grants, and disclosures;
+  - `local-plant-law.{csv,jsonl}`: **`341 → 460`** (`+119` rows adding Jackson County OR + Montecito FPD, Rancho Santa Fe FPD, Moraga-Orinda FD, and San Rafael FD authority-grain lists);
+  - `jurisdiction-reviews.{csv,jsonl}`: **`159`** G6 primary-sourced `sourced-none` review receipts completing the `51/51 × 6` state floor;
+  - **`wui-requirements.{csv,jsonl}` (NEW 7th table):** **`153`** primary-cited WUI building-component requirements across CWUIC, IWUIC (2018/2021/2024), Colorado CWRC 2025, Oregon ORSC R327, local WUI codes, and IBHS Wildfire Prepared Home — resolving every `requirementIds[]` foreign key in `construction-applications.jsonl`;
+  - **`explore-us-wildfire-law.ipynb` (NEW):** Runnable starter Jupyter notebook demonstrating 51-state coverage, typed G7 remodel triggers, authority joins, local plant bans, and WUI requirements analysis.
+- **`plants-evidence`** — Expanded primary source registry from **`210 → 219`** sources (`+9` local/FPD/botanical authorities including `rhs-plant-finder`, `jackson-county-or`, and 4 California FPD plant lists) across `3,848` taxa and `30,242` cited evidence rows.
+- **`us-wui-ordinances`** — Strictly tracker-only (`125` primary-cited ordinances across `25` states and **`74 → 76`** earned local jurisdictions, with `recordId` links to `us-wildfire-law`).
+- **`osfm-bml-censuses`** — Unchanged frozen `276`-listing / `16`-category CAL FIRE OSFM BML census with verified Croissant 1.1 digests.
+
 ## v2.0.0 (2026.12.18) — JSON v2 Contract & `us-wildfire-law` Statutory Dataset
 
 Major data contract release (`DATA_CONTRACT_VERSION = "2.0.0"`, `schemaVersion: 2`)

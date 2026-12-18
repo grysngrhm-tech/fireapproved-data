@@ -51,7 +51,7 @@
   },
   "@type": "sc:Dataset",
   "name": "US Wildland-Urban Interface (WUI) ordinances & code tracker",
-  "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinance tracker records across 25 US states and 74 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
+  "description": "125 primary-cited state and local WUI building-code, defensible-space, Zone 0, and hazard-mapping ordinance tracker records across 25 US states and 76 local jurisdictions, each linked to its official statute, municipal code, rulemaking docket, or CWPP with an explicit verification date.",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "url": "https://fireapproved.com/places/",
@@ -84,8 +84,8 @@
       "name": "us-wui-ordinances.csv",
       "contentUrl": "us-wui-ordinances.csv",
       "encodingFormat": "text/csv",
-      "contentSize": "133262 B",
-      "sha256": "02adec41f9526304ca32868e8378a753e48438622d5e0085dfc638b1ce9aebe9"
+      "contentSize": "133715 B",
+      "sha256": "06a4d1e0dc2ee8cd7b8f1e5d0cae45c40e571a0d5df0129c18b74bd066c7776a"
     },
     {
       "@type": "cr:FileObject",
@@ -93,8 +93,8 @@
       "name": "us-wui-ordinances.jsonl",
       "contentUrl": "us-wui-ordinances.jsonl",
       "encodingFormat": "application/jsonl",
-      "contentSize": "242631 B",
-      "sha256": "58fdbd933c96258902c9648c7d50e3582c81b813c254fe809e04f5763a279ce0"
+      "contentSize": "243371 B",
+      "sha256": "a11ab91fbb63c137400335cf85fc5d0c231e01526ecc7945467ccfe0820d4f5b"
     }
   ],
   "recordSet": [

@@ -19,15 +19,15 @@ exclusively on [fireapproved.com](https://fireapproved.com).
 > the mirror splits statutory law records from the rulemaking tracker:
 > [`datasets/us-wildfire-law/`](datasets/us-wildfire-law/) publishes typed CSV, JSONL, and Croissant tables
 > generated directly from FireApproved's primary law collections (`construction-applications`, `defensible-space`,
-> `insurance-programs`, `authorities`, `local-plant-law`, and `jurisdiction-reviews`), while [`datasets/us-wui-ordinances/`](datasets/us-wui-ordinances/)
+> `insurance-programs`, `authorities`, `local-plant-law`, `jurisdiction-reviews`, and `wui-requirements`), while [`datasets/us-wui-ordinances/`](datasets/us-wui-ordinances/)
 > remains strictly focused on the state & local WUI rulemaking and ordinance tracker. On fireapproved.com,
 > `/data/place-index.json`, `/data/applications.json`, and `/materials/{id}.json` follow `schemaVersion: 2`.
 
 | Dataset | Scope | Canonical on FireApproved | Mirrors |
 |---|---|---|---|
-| [Plants flammability evidence](datasets/plants-evidence/) | 3,848 taxa, 30,242 evidence rows, 210 primary sources, 430 USFS FEIS species (1,081 assertions), 1,302 maintenance assertions. Source documents dated 1968–2026-12-18. | https://fireapproved.com/plants/ | [Zenodo](https://doi.org/10.5281/zenodo.22099745) · [Hugging Face](https://huggingface.co/datasets/fireapproved/plants-evidence) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/plants-evidence) |
-| [US wildfire law registry](datasets/us-wildfire-law/) | Typed statutory & regulatory tables across 51 states: 62 construction-code applications, 38 defensible-space laws, 43 wildfire insurance programs, 10 regional/fire-district authorities, 341 local/authority planting-law assertions, and 159 G6 jurisdiction review receipts. | https://fireapproved.com/places/ | GitHub mirror (external registry sync staged for v2.0.0) |
-| [US WUI ordinances & code tracker](datasets/us-wui-ordinances/) | 125 primary-cited state & local WUI building-code, defensible-space, and hazard-mapping ordinance tracker records across 25 states and 74 local jurisdictions. | https://fireapproved.com/places/ | [Zenodo](https://doi.org/10.5281/zenodo.25277511) · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances) |
+| [Plants flammability evidence](datasets/plants-evidence/) | 3,848 taxa, 30,242 evidence rows, 219 primary sources, 430 USFS FEIS species (1,081 assertions), 1,302 maintenance assertions. Source documents dated 1968–2026-12-18. | https://fireapproved.com/plants/ | [Zenodo](https://doi.org/10.5281/zenodo.22099745) · [Hugging Face](https://huggingface.co/datasets/fireapproved/plants-evidence) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/plants-evidence) |
+| [US wildfire law registry](datasets/us-wildfire-law/) | Seven typed statutory & regulatory tables across 51 states: 93 construction-code applications, 89 defensible-space laws, 43 wildfire insurance programs, 31 regional/fire-district authorities, 460 local/authority planting-law assertions, 159 G6 jurisdiction review receipts, and 153 WUI building-component requirements. | https://fireapproved.com/places/ | [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wildfire-law) · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wildfire-law) |
+| [US WUI ordinances & code tracker](datasets/us-wui-ordinances/) | 125 primary-cited state & local WUI building-code, defensible-space, and hazard-mapping ordinance tracker records across 25 states and 76 local jurisdictions. | https://fireapproved.com/places/ | [Zenodo](https://doi.org/10.5281/zenodo.25277511) · [Hugging Face](https://huggingface.co/datasets/fireapproved/us-wui-ordinances) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/us-wui-ordinances) |
 | [OSFM BML WUI category censuses](datasets/osfm-bml-censuses/) | 276 listings across 16 OSFM category codes. California listings issued 2026-03-19 through 2026-08-19, frozen 2026-08-25. | https://fireapproved.com/data/ | [Zenodo](https://doi.org/10.5281/zenodo.22099755) · [Hugging Face](https://huggingface.co/datasets/fireapproved/osfm-bml-censuses) · [Kaggle](https://www.kaggle.com/datasets/fireapproved/osfm-bml-censuses) |
 | [ORSC R327 local adoption (legacy)](datasets/r327-adoption/) | 5 Oregon municipalities (superseded as a standalone publication by `us-wildfire-law` and `us-wui-ordinances`). | https://fireapproved.com/data/r327-adoption/ | GitHub mirror only |
 
@@ -59,9 +59,10 @@ verdict you have to take on faith.
 It covers the whole decision, not just the planting list:
 
 - 📍 **[Places](https://fireapproved.com/places/)** — start with where you are.
-  One briefing per state covering what the code adopted there
-  [actually says](https://fireapproved.com/requirements/) and tracking 125 state
-  and local WUI ordinances, cited to the ordinance rather than to a summary of it.
+  Briefings for all 51 US states/DC plus 119 local jurisdictions and 31 regional
+  or fire-district authorities covering what adopted codes
+  [actually say](https://fireapproved.com/requirements/) (153 primary-cited WUI
+  requirements) alongside 125 tracked state and local WUI ordinances.
 - 🌿 **[Plants](https://fireapproved.com/plants/)** — thousands of taxa with
   every cited rating, browsable [by genus](https://fireapproved.com/plants/genus/)
   or [by the source that rated it](https://fireapproved.com/plants/source/),
